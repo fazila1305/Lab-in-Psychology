@@ -1,0 +1,1586 @@
+14.9733 	INFO 	Loaded monitor calibration from ['2025_08_06 22:11']
+15.4487 	INFO 	Using renderer 'Intel(R) UHD Graphics' for graphics
+15.4488 	INFO 	OpenGL version supported by driver is 4..
+15.5022 	EXP 	Created window1 = Window(allowGUI=False, allowStencil=False, autoLog=True, backendConf=UNKNOWN, backgroundFit=<method-wrapper '__getattribute__' of attributeSetter object at 0x0000024618985C90>, backgroundImage=<method-wrapper '__getattribute__' of attributeSetter object at 0x0000024618985C30>, bitsMode=UNKNOWN, blendMode='avg', bpc=(8, 8, 8), color=array([0, 0, 0]), colorSpace='rgb', depthBits=8, fullscr=True, gamma=None, gammaErrorPolicy='raise', infoMsg=UNKNOWN, lms=UNKNOWN, monitor=<psychopy.monitors.calibTools.Monitor object at 0x0000024618A37550>, multiSample=False, name='window1', numSamples=2, pos=[np.float64(0.0), np.float64(0.0)], screen=0, size=array([1366,  768]), stencilBits=0, stereo=False, title='PsychoPy', units='height', useFBO=True, useRetina=False, viewOri=0.0, viewPos=None, viewScale=None, waitBlanking=True, winType='pyglet')
+15.5022 	EXP 	window1: backgroundImage = ''
+15.5022 	EXP 	window1: backgroundFit = 'none'
+15.8347 	EXP 	window1: Attempting to measure frame rate of screen (0) ...
+15.8347 	EXP 	window1: recordFrameIntervals = False
+15.9767 	EXP 	window1: recordFrameIntervals = True
+16.1598 	EXP 	Screen (0) actual frame rate measured at 60.23Hz
+16.1598 	EXP 	window1: recordFrameIntervals = False
+16.3078 	INFO 	keyboard.Keyboard is using ptb backend.
+16.3081 	INFO 	keyboard.Keyboard is using ptb backend.
+16.3081 	EXP 	Selective Orientation: status = STARTED
+16.3123 	EXP 	Created fixation = ShapeStim(__class__=<class 'psychopy.visual.shape.ShapeStim'>, anchor=('center', 'center'), autoDraw=False, autoLog=True, closeShape=True, color=method-wrapper(...), colorSpace='rgb', contrast=None, depth=0.0, draggable=False, fillColor=array([1, 1, 1]), fillColorSpace='rgb', fillRGB=array([1, 1, 1]), interpolate=True, lineColor=array([1., 1., 1.]), lineColorSpace='rgb', lineRGB=array([1, 1, 1]), lineWidth=1.0, name='fixation', opacity=1, ori=0.0, pos=array([0., 0.]), size=array([10., 10.]), units='pix', vertices=ndarray(...), win=Window(...), windingRule=None)
+16.3262 	EXP 	Created grating = GratingStim(__class__=<class 'psychopy.visual.grating.GratingStim'>, anchor='center', autoDraw=False, autoLog=True, blendmode='avg', color=array([0.3, 0.3, 0.3]), colorSpace='rgb', contrast=0.3, depth=-1.0, draggable=False, interpolate=True, mask='gauss', maskParams=None, name='grating', opacity=1, ori=1.0, phase=array([0., 0.]), pos=array([0., 0.]), rgbPedestal=array([0., 0., 0.]), sf=array([5., 5.]), size=array([0.2, 0.2]), tex='sin', texRes=128.0, units='height', win=Window(...))
+0.0030 	EXP 	New trial (rep=0, index=0): <Trial 0 (0 in rep 0) data={'thisN': 0, 'thisTrialN': 0, 'thisRepN': 0}>
+0.0051 	EXP 	grating: ori = np.float64(0.0)
+0.0051 	EXP 	fixation: autoDraw = True
+0.8161 	EXP 	Device response: <KeyPress from None: t=0.7854105001315475, value=up, duration=None>
+0.8172 	DATA 	Keypress: up
+0.9978 	EXP 	Device response: <KeyPress from None: t=0.7854105001315475, value=up, duration=0.20492640044540167>
+1.0145 	INFO 	Keyboard events cleared
+1.0144 	EXP 	fixation: autoDraw = False
+1.0144 	EXP 	grating: autoDraw = True
+1.0144 	EXP 	grating: tex = 'sin'
+1.3138 	EXP 	grating: autoDraw = False
+3.1796 	EXP 	Device response: <KeyPress from None: t=3.176838400773704, value=down, duration=None>
+3.1801 	EXP 	New trial (rep=1, index=0): <Trial 1 (0 in rep 1) data={'thisN': 1, 'thisTrialN': 0, 'thisRepN': 1}>
+3.1817 	DATA 	Keypress: down
+3.1956 	EXP 	fixation: autoDraw = False
+3.1956 	EXP 	grating: autoDraw = False
+3.1956 	EXP 	grating: ori = np.float64(0.0)
+3.1956 	EXP 	fixation: autoDraw = True
+3.3800 	EXP 	Device response: <KeyPress from None: t=3.176838400773704, value=down, duration=0.18711509928107262>
+3.7973 	DATA 	Keypress: down
+3.8122 	EXP 	Device response: <KeyPress from None: t=3.7959475005045533, value=down, duration=None>
+3.9460 	EXP 	Device response: <KeyPress from None: t=3.7959475005045533, value=down, duration=0.13523869961500168>
+4.1945 	INFO 	Keyboard events cleared
+4.1944 	EXP 	grating: autoDraw = True
+4.2113 	EXP 	fixation: autoDraw = False
+4.4945 	EXP 	grating: autoDraw = False
+5.6115 	EXP 	Device response: <KeyPress from None: t=5.610325800254941, value=down, duration=None>
+5.6124 	EXP 	New trial (rep=2, index=0): <Trial 2 (0 in rep 2) data={'thisN': 2, 'thisTrialN': 0, 'thisRepN': 2}>
+5.6151 	DATA 	Keypress: down
+5.6264 	EXP 	fixation: autoDraw = False
+5.6264 	EXP 	grating: autoDraw = False
+5.6264 	EXP 	grating: ori = np.float64(1.0)
+5.6264 	EXP 	fixation: autoDraw = True
+5.8941 	EXP 	Device response: <KeyPress from None: t=5.610325800254941, value=down, duration=0.2789735998958349>
+6.2765 	EXP 	Device response: <KeyPress from None: t=6.275064400397241, value=down, duration=None>
+6.2781 	DATA 	Keypress: down
+6.4591 	EXP 	Device response: <KeyPress from None: t=6.275064400397241, value=down, duration=0.17400719970464706>
+6.6258 	INFO 	Keyboard events cleared
+6.6257 	EXP 	fixation: autoDraw = False
+6.6257 	EXP 	grating: autoDraw = True
+6.9255 	EXP 	grating: autoDraw = False
+7.4251 	EXP 	Device response: <KeyPress from None: t=7.412628500722349, value=down, duration=None>
+7.4253 	EXP 	New trial (rep=3, index=0): <Trial 3 (0 in rep 3) data={'thisN': 3, 'thisTrialN': 0, 'thisRepN': 3}>
+7.4277 	DATA 	Keypress: down
+7.4415 	EXP 	fixation: autoDraw = False
+7.4415 	EXP 	grating: autoDraw = False
+7.4415 	EXP 	grating: ori = np.float64(0.0)
+7.4415 	EXP 	fixation: autoDraw = True
+7.6079 	EXP 	Device response: <KeyPress from None: t=7.412628500722349, value=down, duration=0.18074389919638634>
+7.8913 	EXP 	Device response: <KeyPress from None: t=7.879011300392449, value=down, duration=None>
+7.8920 	DATA 	Keypress: down
+8.0242 	EXP 	Device response: <KeyPress from None: t=7.879011300392449, value=down, duration=0.1387913003563881>
+8.4402 	INFO 	Keyboard events cleared
+8.4402 	EXP 	grating: autoDraw = True
+8.4568 	EXP 	fixation: autoDraw = False
+8.7407 	EXP 	grating: autoDraw = False
+8.8568 	EXP 	Device response: <KeyPress from None: t=8.849313599988818, value=down, duration=None>
+8.8570 	EXP 	New trial (rep=4, index=0): <Trial 4 (0 in rep 4) data={'thisN': 4, 'thisTrialN': 0, 'thisRepN': 4}>
+8.8579 	DATA 	Keypress: down
+8.8731 	EXP 	fixation: autoDraw = False
+8.8731 	EXP 	grating: autoDraw = False
+8.8731 	EXP 	grating: ori = np.float64(0.0)
+8.8731 	EXP 	fixation: autoDraw = True
+9.0746 	EXP 	Device response: <KeyPress from None: t=8.849313599988818, value=down, duration=0.2079592002555728>
+9.3906 	EXP 	Device response: <KeyPress from None: t=9.378724600188434, value=down, duration=None>
+9.3921 	DATA 	Keypress: down
+9.5228 	EXP 	Device response: <KeyPress from None: t=9.378724600188434, value=down, duration=0.1412438005208969>
+9.8727 	INFO 	Keyboard events cleared
+9.8725 	EXP 	fixation: autoDraw = False
+9.8725 	EXP 	grating: autoDraw = True
+10.1717 	EXP 	grating: autoDraw = False
+10.4560 	EXP 	Device response: <KeyPress from None: t=10.454326500184834, value=up, duration=None>
+10.4564 	EXP 	New trial (rep=5, index=0): <Trial 5 (0 in rep 5) data={'thisN': 5, 'thisTrialN': 0, 'thisRepN': 5}>
+10.4580 	DATA 	Keypress: up
+10.4717 	EXP 	fixation: autoDraw = False
+10.4717 	EXP 	grating: autoDraw = False
+10.4717 	EXP 	grating: ori = np.float64(0.0)
+10.4717 	EXP 	fixation: autoDraw = True
+10.4885 	EXP 	Device response: <KeyPress from None: t=10.485763899981976, value=lshift, duration=None>
+10.4897 	DATA 	Keypress: lshift
+10.5897 	EXP 	Device response: <KeyPress from None: t=10.485763899981976, value=lshift, duration=0.09439780004322529>
+10.6895 	EXP 	Device response: <KeyPress from None: t=10.454326500184834, value=up, duration=0.2246395004913211>
+10.8897 	EXP 	Device response: <KeyPress from None: t=10.880579099990427, value=up, duration=None>
+10.8912 	DATA 	Keypress: up
+11.0721 	EXP 	Device response: <KeyPress from None: t=10.880579099990427, value=up, duration=0.1814112002030015>
+11.4710 	INFO 	Keyboard events cleared
+11.4709 	EXP 	fixation: autoDraw = False
+11.4709 	EXP 	grating: autoDraw = True
+11.7704 	EXP 	grating: autoDraw = False
+11.9377 	EXP 	Device response: <KeyPress from None: t=11.929387300275266, value=up, duration=None>
+11.9380 	EXP 	New trial (rep=6, index=0): <Trial 6 (0 in rep 6) data={'thisN': 6, 'thisTrialN': 0, 'thisRepN': 6}>
+11.9393 	DATA 	Keypress: up
+11.9541 	EXP 	fixation: autoDraw = False
+11.9541 	EXP 	grating: autoDraw = False
+11.9541 	EXP 	grating: ori = np.float64(-5.0)
+11.9541 	EXP 	fixation: autoDraw = True
+12.1039 	EXP 	Device response: <KeyPress from None: t=11.929387300275266, value=up, duration=0.15831559989601374>
+12.3374 	EXP 	Device response: <KeyPress from None: t=12.330843400210142, value=up, duration=None>
+12.3387 	DATA 	Keypress: up
+12.5210 	EXP 	Device response: <KeyPress from None: t=12.330843400210142, value=up, duration=0.18231859989464283>
+12.9528 	INFO 	Keyboard events cleared
+12.9526 	EXP 	grating: autoDraw = True
+12.9692 	EXP 	fixation: autoDraw = False
+13.2526 	EXP 	grating: autoDraw = False
+13.2860 	EXP 	Device response: <KeyPress from None: t=13.27998370025307, value=up, duration=None>
+13.2863 	EXP 	New trial (rep=7, index=0): <Trial 7 (0 in rep 7) data={'thisN': 7, 'thisTrialN': 0, 'thisRepN': 7}>
+13.2874 	DATA 	Keypress: up
+13.3020 	EXP 	fixation: autoDraw = False
+13.3020 	EXP 	grating: autoDraw = False
+13.3020 	EXP 	grating: ori = np.float64(4.0)
+13.3020 	EXP 	fixation: autoDraw = True
+13.4691 	EXP 	Device response: <KeyPress from None: t=13.27998370025307, value=up, duration=0.18190240021795034>
+13.7028 	EXP 	Device response: <KeyPress from None: t=13.701874100603163, value=up, duration=None>
+13.7038 	DATA 	Keypress: up
+13.8529 	EXP 	Device response: <KeyPress from None: t=13.701874100603163, value=up, duration=0.14743269979953766>
+14.3015 	INFO 	Keyboard events cleared
+14.3014 	EXP 	fixation: autoDraw = False
+14.3014 	EXP 	grating: autoDraw = True
+14.6010 	EXP 	grating: autoDraw = False
+14.6177 	EXP 	Device response: <KeyPress from None: t=14.608667300082743, value=up, duration=None>
+14.6179 	EXP 	New trial (rep=8, index=0): <Trial 8 (0 in rep 8) data={'thisN': 8, 'thisTrialN': 0, 'thisRepN': 8}>
+14.6186 	DATA 	Keypress: up
+14.6343 	EXP 	fixation: autoDraw = False
+14.6343 	EXP 	grating: autoDraw = False
+14.6343 	EXP 	grating: ori = np.float64(0.0)
+14.6343 	EXP 	fixation: autoDraw = True
+14.7845 	EXP 	Device response: <KeyPress from None: t=14.608667300082743, value=up, duration=0.1678995005786419>
+15.0673 	EXP 	Device response: <KeyPress from None: t=15.058510300703347, value=up, duration=None>
+15.0680 	DATA 	Keypress: up
+15.2170 	EXP 	Device response: <KeyPress from None: t=15.058510300703347, value=up, duration=0.14355699997395277>
+15.6169 	INFO 	Keyboard events cleared
+15.6168 	EXP 	grating: autoDraw = True
+15.6336 	EXP 	fixation: autoDraw = False
+15.9166 	EXP 	grating: autoDraw = False
+15.9181 	EXP 	Device response: <KeyPress from None: t=15.917735800147057, value=up, duration=None>
+15.9186 	EXP 	New trial (rep=9, index=0): <Trial 9 (0 in rep 9) data={'thisN': 9, 'thisTrialN': 0, 'thisRepN': 9}>
+15.9204 	DATA 	Keypress: up
+15.9334 	EXP 	fixation: autoDraw = False
+15.9334 	EXP 	grating: autoDraw = False
+15.9334 	EXP 	grating: ori = np.float64(-3.0)
+15.9334 	EXP 	fixation: autoDraw = True
+16.0997 	EXP 	Device response: <KeyPress from None: t=15.917735800147057, value=up, duration=0.18008580058813095>
+16.3993 	EXP 	Device response: <KeyPress from None: t=16.39818250015378, value=up, duration=None>
+16.3997 	DATA 	Keypress: up
+16.5504 	EXP 	Device response: <KeyPress from None: t=16.39818250015378, value=up, duration=0.1447673998773098>
+16.9330 	INFO 	Keyboard events cleared
+16.9327 	EXP 	grating: autoDraw = True
+16.9492 	EXP 	fixation: autoDraw = False
+17.2322 	EXP 	grating: autoDraw = False
+17.2495 	EXP 	Device response: <KeyPress from None: t=17.234868600033224, value=up, duration=None>
+17.2499 	EXP 	New trial (rep=10, index=0): <Trial 10 (0 in rep 10) data={'thisN': 10, 'thisTrialN': 0, 'thisRepN': 10}>
+17.2511 	DATA 	Keypress: up
+17.2653 	EXP 	fixation: autoDraw = False
+17.2653 	EXP 	grating: autoDraw = False
+17.2653 	EXP 	grating: ori = np.float64(0.0)
+17.2653 	EXP 	fixation: autoDraw = True
+17.4489 	EXP 	Device response: <KeyPress from None: t=17.234868600033224, value=up, duration=0.19916810002177954>
+17.7320 	EXP 	Device response: <KeyPress from None: t=17.721451200544834, value=up, duration=None>
+17.7327 	DATA 	Keypress: up
+17.8650 	EXP 	Device response: <KeyPress from None: t=17.721451200544834, value=up, duration=0.14336080010980368>
+18.2640 	INFO 	Keyboard events cleared
+18.2639 	EXP 	grating: autoDraw = True
+18.2808 	EXP 	fixation: autoDraw = False
+18.5635 	EXP 	grating: autoDraw = False
+18.8973 	EXP 	Device response: <KeyPress from None: t=18.886331000365317, value=up, duration=None>
+18.8978 	EXP 	New trial (rep=11, index=0): <Trial 11 (0 in rep 11) data={'thisN': 11, 'thisTrialN': 0, 'thisRepN': 11}>
+18.8991 	DATA 	Keypress: up
+18.9138 	EXP 	fixation: autoDraw = False
+18.9138 	EXP 	grating: autoDraw = False
+18.9138 	EXP 	grating: ori = np.float64(-3.0)
+18.9138 	EXP 	fixation: autoDraw = True
+19.0642 	EXP 	Device response: <KeyPress from None: t=18.886331000365317, value=up, duration=0.17411720007658005>
+19.2637 	EXP 	Device response: <KeyPress from None: t=19.255009500309825, value=up, duration=None>
+19.2646 	DATA 	Keypress: up
+19.4139 	EXP 	Device response: <KeyPress from None: t=19.255009500309825, value=up, duration=0.15239099971950054>
+19.9130 	INFO 	Keyboard events cleared
+19.9128 	EXP 	grating: autoDraw = True
+19.9294 	EXP 	fixation: autoDraw = False
+20.2127 	EXP 	grating: autoDraw = False
+20.3463 	EXP 	Device response: <KeyPress from None: t=20.33554350025952, value=up, duration=None>
+20.3468 	EXP 	New trial (rep=12, index=0): <Trial 12 (0 in rep 12) data={'thisN': 12, 'thisTrialN': 0, 'thisRepN': 12}>
+20.3488 	DATA 	Keypress: up
+20.3623 	EXP 	fixation: autoDraw = False
+20.3623 	EXP 	grating: autoDraw = False
+20.3623 	EXP 	grating: ori = np.float64(-5.0)
+20.3623 	EXP 	fixation: autoDraw = True
+20.5467 	EXP 	Device response: <KeyPress from None: t=20.33554350025952, value=up, duration=0.20632840041071177>
+20.8121 	EXP 	Device response: <KeyPress from None: t=20.796872400678694, value=up, duration=None>
+20.8132 	DATA 	Keypress: up
+20.9951 	EXP 	Device response: <KeyPress from None: t=20.796872400678694, value=up, duration=0.1855181995779276>
+21.3612 	INFO 	Keyboard events cleared
+21.3612 	EXP 	grating: autoDraw = True
+21.3779 	EXP 	fixation: autoDraw = False
+21.6614 	EXP 	grating: autoDraw = False
+21.7792 	DATA 	Keypress: up
+21.7956 	EXP 	Device response: <KeyPress from None: t=21.77867940068245, value=up, duration=None>
+21.7961 	EXP 	New trial (rep=13, index=0): <Trial 13 (0 in rep 13) data={'thisN': 13, 'thisTrialN': 0, 'thisRepN': 13}>
+21.8108 	EXP 	fixation: autoDraw = False
+21.8108 	EXP 	grating: autoDraw = False
+21.8108 	EXP 	grating: ori = np.float64(1.0)
+21.8108 	EXP 	fixation: autoDraw = True
+21.9441 	EXP 	Device response: <KeyPress from None: t=21.77867940068245, value=up, duration=0.16150589939206839>
+22.1938 	EXP 	Device response: <KeyPress from None: t=22.18997300043702, value=up, duration=None>
+22.1944 	DATA 	Keypress: up
+22.3615 	EXP 	Device response: <KeyPress from None: t=22.18997300043702, value=up, duration=0.16301480028778315>
+22.8101 	INFO 	Keyboard events cleared
+22.8099 	EXP 	fixation: autoDraw = False
+22.8099 	EXP 	grating: autoDraw = True
+23.1095 	EXP 	grating: autoDraw = False
+23.1927 	EXP 	Device response: <KeyPress from None: t=23.177475600503385, value=up, duration=None>
+23.1929 	EXP 	New trial (rep=14, index=0): <Trial 14 (0 in rep 14) data={'thisN': 14, 'thisTrialN': 0, 'thisRepN': 14}>
+23.1939 	DATA 	Keypress: up
+23.2092 	EXP 	fixation: autoDraw = False
+23.2092 	EXP 	grating: autoDraw = False
+23.2092 	EXP 	grating: ori = np.float64(2.0)
+23.2092 	EXP 	fixation: autoDraw = True
+23.3768 	EXP 	Device response: <KeyPress from None: t=23.177475600503385, value=up, duration=0.19868179969489574>
+23.6596 	EXP 	Device response: <KeyPress from None: t=23.652050300501287, value=up, duration=None>
+23.6610 	DATA 	Keypress: up
+23.8087 	EXP 	Device response: <KeyPress from None: t=23.652050300501287, value=up, duration=0.1548523996025324>
+24.2093 	INFO 	Keyboard events cleared
+24.2089 	EXP 	fixation: autoDraw = False
+24.2089 	EXP 	grating: autoDraw = True
+24.5244 	EXP 	grating: autoDraw = False
+24.5745 	EXP 	Device response: <KeyPress from None: t=24.571434100158513, value=up, duration=None>
+24.5747 	EXP 	New trial (rep=15, index=0): <Trial 15 (0 in rep 15) data={'thisN': 15, 'thisTrialN': 0, 'thisRepN': 15}>
+24.5753 	DATA 	Keypress: up
+24.5909 	EXP 	fixation: autoDraw = False
+24.5909 	EXP 	grating: autoDraw = False
+24.5909 	EXP 	grating: ori = np.float64(0.0)
+24.5909 	EXP 	fixation: autoDraw = True
+24.7411 	EXP 	Device response: <KeyPress from None: t=24.571434100158513, value=up, duration=0.15513450000435114>
+24.9911 	EXP 	Device response: <KeyPress from None: t=24.97616420034319, value=up, duration=None>
+24.9917 	DATA 	Keypress: up
+25.1746 	EXP 	Device response: <KeyPress from None: t=24.97616420034319, value=up, duration=0.1909467000514269>
+25.5903 	INFO 	Keyboard events cleared
+25.5902 	EXP 	fixation: autoDraw = False
+25.5902 	EXP 	grating: autoDraw = True
+25.8569 	EXP 	Device response: <KeyPress from None: t=25.851174000650644, value=down, duration=None>
+25.8571 	EXP 	New trial (rep=16, index=0): <Trial 16 (0 in rep 16) data={'thisN': 16, 'thisTrialN': 0, 'thisRepN': 16}>
+25.8578 	DATA 	Keypress: down
+25.8731 	EXP 	fixation: autoDraw = False
+25.8731 	EXP 	grating: autoDraw = False
+25.8731 	EXP 	grating: ori = np.float64(0.0)
+25.8731 	EXP 	fixation: autoDraw = True
+26.0731 	EXP 	Device response: <KeyPress from None: t=25.851174000650644, value=down, duration=0.22024569939821959>
+26.3734 	EXP 	Device response: <KeyPress from None: t=26.35786750074476, value=down, duration=None>
+26.3744 	DATA 	Keypress: down
+26.5404 	EXP 	Device response: <KeyPress from None: t=26.35786750074476, value=down, duration=0.1763730999082327>
+26.8724 	INFO 	Keyboard events cleared
+26.8723 	EXP 	fixation: autoDraw = False
+26.8723 	EXP 	grating: autoDraw = True
+27.1725 	EXP 	grating: autoDraw = False
+27.3724 	EXP 	Device response: <KeyPress from None: t=27.366328400559723, value=down, duration=None>
+27.3727 	EXP 	New trial (rep=17, index=0): <Trial 17 (0 in rep 17) data={'thisN': 17, 'thisTrialN': 0, 'thisRepN': 17}>
+27.3737 	DATA 	Keypress: down
+27.3886 	EXP 	fixation: autoDraw = False
+27.3886 	EXP 	grating: autoDraw = False
+27.3886 	EXP 	grating: ori = np.float64(0.0)
+27.3886 	EXP 	fixation: autoDraw = True
+27.5553 	EXP 	Device response: <KeyPress from None: t=27.366328400559723, value=down, duration=0.18432809971272945>
+27.8549 	EXP 	Device response: <KeyPress from None: t=27.851689000613987, value=down, duration=None>
+27.8555 	DATA 	Keypress: down
+28.0218 	EXP 	Device response: <KeyPress from None: t=27.851689000613987, value=down, duration=0.16688929963856936>
+28.3880 	INFO 	Keyboard events cleared
+28.3879 	EXP 	fixation: autoDraw = False
+28.3879 	EXP 	grating: autoDraw = True
+28.6722 	EXP 	Device response: <KeyPress from None: t=28.6611386006698, value=down, duration=None>
+28.6726 	EXP 	New trial (rep=18, index=0): <Trial 18 (0 in rep 18) data={'thisN': 18, 'thisTrialN': 0, 'thisRepN': 18}>
+28.6738 	DATA 	Keypress: down
+28.6871 	EXP 	grating: autoDraw = False
+28.6871 	EXP 	fixation: autoDraw = False
+28.6871 	EXP 	grating: autoDraw = False
+28.6871 	EXP 	grating: ori = np.float64(3.0)
+28.6871 	EXP 	fixation: autoDraw = True
+28.8548 	EXP 	Device response: <KeyPress from None: t=28.6611386006698, value=down, duration=0.1792105995118618>
+29.1700 	EXP 	Device response: <KeyPress from None: t=29.163278399966657, value=down, duration=None>
+29.1704 	DATA 	Keypress: down
+29.3537 	EXP 	Device response: <KeyPress from None: t=29.163278399966657, value=down, duration=0.1742324000224471>
+29.6861 	INFO 	Keyboard events cleared
+29.6860 	EXP 	grating: autoDraw = True
+29.7026 	EXP 	fixation: autoDraw = False
+29.9859 	EXP 	grating: autoDraw = False
+30.0700 	EXP 	Device response: <KeyPress from None: t=30.065698500722647, value=down, duration=None>
+30.0706 	EXP 	New trial (rep=19, index=0): <Trial 19 (0 in rep 19) data={'thisN': 19, 'thisTrialN': 0, 'thisRepN': 19}>
+30.0717 	DATA 	Keypress: down
+30.0860 	EXP 	fixation: autoDraw = False
+30.0860 	EXP 	grating: autoDraw = False
+30.0860 	EXP 	grating: ori = np.float64(0.0)
+30.0860 	EXP 	fixation: autoDraw = True
+30.2860 	EXP 	Device response: <KeyPress from None: t=30.065698500722647, value=down, duration=0.21122229937464>
+30.5191 	EXP 	Device response: <KeyPress from None: t=30.514616400003433, value=down, duration=None>
+30.5217 	DATA 	Keypress: down
+30.6690 	EXP 	Device response: <KeyPress from None: t=30.514616400003433, value=down, duration=0.15359680075198412>
+31.0857 	INFO 	Keyboard events cleared
+31.0851 	EXP 	fixation: autoDraw = False
+31.0851 	EXP 	grating: autoDraw = True
+31.3845 	EXP 	grating: autoDraw = False
+31.4849 	EXP 	Device response: <KeyPress from None: t=31.477663500234485, value=down, duration=None>
+31.4851 	EXP 	New trial (rep=20, index=0): <Trial 20 (0 in rep 20) data={'thisN': 20, 'thisTrialN': 0, 'thisRepN': 20}>
+31.4860 	DATA 	Keypress: down
+31.5012 	EXP 	fixation: autoDraw = False
+31.5012 	EXP 	grating: autoDraw = False
+31.5012 	EXP 	grating: ori = np.float64(0.0)
+31.5012 	EXP 	fixation: autoDraw = True
+31.6683 	EXP 	Device response: <KeyPress from None: t=31.477663500234485, value=down, duration=0.18692919984459877>
+31.9178 	EXP 	Device response: <KeyPress from None: t=31.913487600162625, value=down, duration=None>
+31.9185 	DATA 	Keypress: down
+32.0854 	EXP 	Device response: <KeyPress from None: t=31.913487600162625, value=down, duration=0.15787670016288757>
+32.5000 	INFO 	Keyboard events cleared
+32.4999 	EXP 	grating: autoDraw = True
+32.5167 	EXP 	fixation: autoDraw = False
+32.7996 	EXP 	grating: autoDraw = False
+33.1495 	EXP 	Device response: <KeyPress from None: t=33.1450903005898, value=up, duration=None>
+33.1497 	EXP 	New trial (rep=21, index=0): <Trial 21 (0 in rep 21) data={'thisN': 21, 'thisTrialN': 0, 'thisRepN': 21}>
+33.1506 	DATA 	Keypress: up
+33.1660 	EXP 	fixation: autoDraw = False
+33.1660 	EXP 	grating: autoDraw = False
+33.1660 	EXP 	grating: ori = np.float64(0.0)
+33.1660 	EXP 	fixation: autoDraw = True
+33.3496 	EXP 	Device response: <KeyPress from None: t=33.1450903005898, value=up, duration=0.1990887001156807>
+33.5665 	EXP 	Device response: <KeyPress from None: t=33.55776550062001, value=up, duration=None>
+33.5674 	DATA 	Keypress: up
+33.7490 	EXP 	Device response: <KeyPress from None: t=33.55776550062001, value=up, duration=0.19098199997097254>
+34.1490 	INFO 	Keyboard events cleared
+34.1489 	EXP 	grating: autoDraw = True
+34.1656 	EXP 	fixation: autoDraw = False
+34.4488 	EXP 	grating: autoDraw = False
+34.5506 	DATA 	Keypress: up
+34.5657 	EXP 	Device response: <KeyPress from None: t=34.549721100367606, value=up, duration=None>
+34.5660 	EXP 	New trial (rep=22, index=0): <Trial 22 (0 in rep 22) data={'thisN': 22, 'thisTrialN': 0, 'thisRepN': 22}>
+34.5819 	EXP 	fixation: autoDraw = False
+34.5819 	EXP 	grating: autoDraw = False
+34.5819 	EXP 	grating: ori = np.float64(0.0)
+34.5819 	EXP 	fixation: autoDraw = True
+34.7675 	EXP 	Device response: <KeyPress from None: t=34.549721100367606, value=up, duration=0.21641379967331886>
+34.9329 	EXP 	Device response: <KeyPress from None: t=34.91688510030508, value=up, duration=None>
+34.9349 	DATA 	Keypress: up
+35.1150 	EXP 	Device response: <KeyPress from None: t=34.91688510030508, value=up, duration=0.1947536999359727>
+35.5807 	INFO 	Keyboard events cleared
+35.5805 	EXP 	grating: autoDraw = True
+35.5969 	EXP 	fixation: autoDraw = False
+35.8802 	EXP 	grating: autoDraw = False
+35.9636 	EXP 	Device response: <KeyPress from None: t=35.96089510060847, value=up, duration=None>
+35.9638 	EXP 	New trial (rep=23, index=0): <Trial 23 (0 in rep 23) data={'thisN': 23, 'thisTrialN': 0, 'thisRepN': 23}>
+35.9645 	DATA 	Keypress: up
+35.9802 	EXP 	fixation: autoDraw = False
+35.9802 	EXP 	grating: autoDraw = False
+35.9802 	EXP 	grating: ori = np.float64(-3.0)
+35.9802 	EXP 	fixation: autoDraw = True
+36.1648 	EXP 	Device response: <KeyPress from None: t=35.96089510060847, value=up, duration=0.18971499986946583>
+36.3638 	EXP 	Device response: <KeyPress from None: t=36.3627802003175, value=up, duration=None>
+36.3645 	DATA 	Keypress: up
+36.5461 	EXP 	Device response: <KeyPress from None: t=36.3627802003175, value=up, duration=0.17174459993839264>
+36.9793 	INFO 	Keyboard events cleared
+36.9792 	EXP 	fixation: autoDraw = False
+36.9792 	EXP 	grating: autoDraw = True
+37.2790 	EXP 	grating: autoDraw = False
+37.3641 	DATA 	Keypress: up
+37.3798 	EXP 	Device response: <KeyPress from None: t=37.36333330068737, value=up, duration=None>
+37.3802 	EXP 	New trial (rep=24, index=0): <Trial 24 (0 in rep 24) data={'thisN': 24, 'thisTrialN': 0, 'thisRepN': 24}>
+37.3952 	EXP 	fixation: autoDraw = False
+37.3952 	EXP 	grating: autoDraw = False
+37.3952 	EXP 	grating: ori = np.float64(0.0)
+37.3952 	EXP 	fixation: autoDraw = True
+37.5465 	EXP 	Device response: <KeyPress from None: t=37.36333330068737, value=up, duration=0.16841959953308105>
+37.8791 	EXP 	Device response: <KeyPress from None: t=37.864116500131786, value=up, duration=None>
+37.8801 	DATA 	Keypress: up
+38.0293 	EXP 	Device response: <KeyPress from None: t=37.864116500131786, value=up, duration=0.15150289982557297>
+38.3943 	INFO 	Keyboard events cleared
+38.3942 	EXP 	fixation: autoDraw = False
+38.3942 	EXP 	grating: autoDraw = True
+38.6943 	EXP 	grating: autoDraw = False
+38.8781 	EXP 	Device response: <KeyPress from None: t=38.87787520047277, value=up, duration=None>
+38.8784 	EXP 	New trial (rep=25, index=0): <Trial 25 (0 in rep 25) data={'thisN': 25, 'thisTrialN': 0, 'thisRepN': 25}>
+38.8798 	DATA 	Keypress: up
+38.8940 	EXP 	fixation: autoDraw = False
+38.8940 	EXP 	grating: autoDraw = False
+38.8940 	EXP 	grating: ori = np.float64(0.0)
+38.8940 	EXP 	fixation: autoDraw = True
+39.0941 	EXP 	Device response: <KeyPress from None: t=38.87787520047277, value=up, duration=0.20719730015844107>
+39.3271 	EXP 	Device response: <KeyPress from None: t=39.324492500163615, value=up, duration=None>
+39.3293 	DATA 	Keypress: up
+39.4771 	EXP 	Device response: <KeyPress from None: t=39.324492500163615, value=up, duration=0.1448095003142953>
+39.8935 	INFO 	Keyboard events cleared
+39.8934 	EXP 	fixation: autoDraw = False
+39.8934 	EXP 	grating: autoDraw = True
+40.1931 	EXP 	grating: autoDraw = False
+40.3932 	EXP 	Device response: <KeyPress from None: t=40.38305320031941, value=down, duration=None>
+40.3936 	EXP 	New trial (rep=26, index=0): <Trial 26 (0 in rep 26) data={'thisN': 26, 'thisTrialN': 0, 'thisRepN': 26}>
+40.3954 	DATA 	Keypress: down
+40.4093 	EXP 	fixation: autoDraw = False
+40.4093 	EXP 	grating: autoDraw = False
+40.4093 	EXP 	grating: ori = np.float64(0.0)
+40.4093 	EXP 	fixation: autoDraw = True
+40.6258 	EXP 	Device response: <KeyPress from None: t=40.38305320031941, value=down, duration=0.22843930032104254>
+40.8252 	EXP 	Device response: <KeyPress from None: t=40.81975209992379, value=down, duration=None>
+40.8258 	DATA 	Keypress: down
+40.9751 	EXP 	Device response: <KeyPress from None: t=40.81975209992379, value=down, duration=0.14792710077017546>
+41.4083 	INFO 	Keyboard events cleared
+41.4082 	EXP 	fixation: autoDraw = False
+41.4082 	EXP 	grating: autoDraw = True
+41.7079 	EXP 	grating: autoDraw = False
+41.7586 	EXP 	Device response: <KeyPress from None: t=41.75451279990375, value=down, duration=None>
+41.7590 	EXP 	New trial (rep=27, index=0): <Trial 27 (0 in rep 27) data={'thisN': 27, 'thisTrialN': 0, 'thisRepN': 27}>
+41.7604 	DATA 	Keypress: down
+41.7748 	EXP 	fixation: autoDraw = False
+41.7748 	EXP 	grating: autoDraw = False
+41.7748 	EXP 	grating: ori = np.float64(2.0)
+41.7748 	EXP 	fixation: autoDraw = True
+41.9080 	EXP 	Device response: <KeyPress from None: t=41.75451279990375, value=down, duration=0.1390740005299449>
+42.1906 	EXP 	Device response: <KeyPress from None: t=42.185665800236166, value=down, duration=None>
+42.1911 	DATA 	Keypress: down
+42.3581 	EXP 	Device response: <KeyPress from None: t=42.185665800236166, value=down, duration=0.16626140009611845>
+42.7744 	INFO 	Keyboard events cleared
+42.7741 	EXP 	grating: autoDraw = True
+42.7901 	EXP 	fixation: autoDraw = False
+43.0899 	EXP 	grating: autoDraw = False
+43.1232 	EXP 	Device response: <KeyPress from None: t=43.10935300029814, value=down, duration=None>
+43.1234 	EXP 	New trial (rep=28, index=0): <Trial 28 (0 in rep 28) data={'thisN': 28, 'thisTrialN': 0, 'thisRepN': 28}>
+43.1244 	DATA 	Keypress: down
+43.1393 	EXP 	fixation: autoDraw = False
+43.1393 	EXP 	grating: autoDraw = False
+43.1393 	EXP 	grating: ori = np.float64(0.0)
+43.1393 	EXP 	fixation: autoDraw = True
+43.3073 	EXP 	Device response: <KeyPress from None: t=43.10935300029814, value=down, duration=0.1863885000348091>
+43.5236 	EXP 	Device response: <KeyPress from None: t=43.52057750057429, value=down, duration=None>
+43.5246 	DATA 	Keypress: down
+43.7066 	EXP 	Device response: <KeyPress from None: t=43.52057750057429, value=down, duration=0.1733983000740409>
+44.1393 	INFO 	Keyboard events cleared
+44.1391 	EXP 	fixation: autoDraw = False
+44.1391 	EXP 	grating: autoDraw = True
+44.4221 	EXP 	Device response: <KeyPress from None: t=44.40912290010601, value=down, duration=None>
+44.4223 	EXP 	New trial (rep=29, index=0): <Trial 29 (0 in rep 29) data={'thisN': 29, 'thisTrialN': 0, 'thisRepN': 29}>
+44.4232 	DATA 	Keypress: down
+44.4384 	EXP 	grating: autoDraw = False
+44.4384 	EXP 	fixation: autoDraw = False
+44.4384 	EXP 	grating: autoDraw = False
+44.4384 	EXP 	grating: ori = np.float64(-4.0)
+44.4384 	EXP 	fixation: autoDraw = True
+44.5886 	EXP 	Device response: <KeyPress from None: t=44.40912290010601, value=down, duration=0.17867100052535534>
+44.9054 	EXP 	Device response: <KeyPress from None: t=44.89077510032803, value=down, duration=None>
+44.9062 	DATA 	Keypress: down
+45.0719 	EXP 	Device response: <KeyPress from None: t=44.89077510032803, value=down, duration=0.1725212000310421>
+45.4374 	INFO 	Keyboard events cleared
+45.4374 	EXP 	grating: autoDraw = True
+45.4541 	EXP 	fixation: autoDraw = False
+45.7368 	EXP 	grating: autoDraw = False
+45.8049 	EXP 	Device response: <KeyPress from None: t=45.79764830041677, value=down, duration=None>
+45.8054 	EXP 	New trial (rep=30, index=0): <Trial 30 (0 in rep 30) data={'thisN': 30, 'thisTrialN': 0, 'thisRepN': 30}>
+45.8072 	DATA 	Keypress: down
+45.8207 	EXP 	fixation: autoDraw = False
+45.8207 	EXP 	grating: autoDraw = False
+45.8207 	EXP 	grating: ori = np.float64(-5.0)
+45.8207 	EXP 	fixation: autoDraw = True
+45.9705 	EXP 	Device response: <KeyPress from None: t=45.79764830041677, value=down, duration=0.16516039986163378>
+46.3384 	EXP 	Device response: <KeyPress from None: t=46.3273498006165, value=down, duration=None>
+46.3405 	DATA 	Keypress: down
+46.5045 	EXP 	Device response: <KeyPress from None: t=46.3273498006165, value=down, duration=0.16283159982413054>
+46.8201 	INFO 	Keyboard events cleared
+46.8199 	EXP 	fixation: autoDraw = False
+46.8199 	EXP 	grating: autoDraw = True
+47.1193 	EXP 	grating: autoDraw = False
+47.1199 	EXP 	Device response: <KeyPress from None: t=47.112755600363016, value=up, duration=None>
+47.1203 	EXP 	New trial (rep=31, index=0): <Trial 31 (0 in rep 31) data={'thisN': 31, 'thisTrialN': 0, 'thisRepN': 31}>
+47.1216 	DATA 	Keypress: up
+47.1360 	EXP 	fixation: autoDraw = False
+47.1360 	EXP 	grating: autoDraw = False
+47.1360 	EXP 	grating: ori = np.float64(4.0)
+47.1360 	EXP 	fixation: autoDraw = True
+47.4365 	EXP 	Device response: <KeyPress from None: t=47.112755600363016, value=up, duration=0.3171084001660347>
+47.6711 	EXP 	Device response: <KeyPress from None: t=47.67067799996585, value=up, duration=None>
+47.6727 	DATA 	Keypress: up
+47.8521 	EXP 	Device response: <KeyPress from None: t=47.67067799996585, value=up, duration=0.17690519988536835>
+48.1346 	INFO 	Keyboard events cleared
+48.1345 	EXP 	grating: autoDraw = True
+48.1515 	EXP 	fixation: autoDraw = False
+48.4342 	EXP 	grating: autoDraw = False
+48.5517 	EXP 	Device response: <KeyPress from None: t=48.5427155001089, value=up, duration=None>
+48.5519 	EXP 	New trial (rep=32, index=0): <Trial 32 (0 in rep 32) data={'thisN': 32, 'thisTrialN': 0, 'thisRepN': 32}>
+48.5529 	DATA 	Keypress: up
+48.5679 	EXP 	fixation: autoDraw = False
+48.5679 	EXP 	grating: autoDraw = False
+48.5679 	EXP 	grating: ori = np.float64(0.0)
+48.5679 	EXP 	fixation: autoDraw = True
+48.7507 	EXP 	Device response: <KeyPress from None: t=48.5427155001089, value=up, duration=0.19429749995470047>
+49.0021 	EXP 	Device response: <KeyPress from None: t=48.98975680023432, value=up, duration=None>
+49.0039 	DATA 	Keypress: up
+49.1348 	EXP 	Device response: <KeyPress from None: t=48.98975680023432, value=up, duration=0.13646840024739504>
+49.5672 	INFO 	Keyboard events cleared
+49.5670 	EXP 	fixation: autoDraw = False
+49.5670 	EXP 	grating: autoDraw = True
+49.8662 	EXP 	grating: autoDraw = False
+49.9996 	EXP 	Device response: <KeyPress from None: t=49.99874710012227, value=up, duration=None>
+49.9997 	EXP 	New trial (rep=33, index=0): <Trial 33 (0 in rep 33) data={'thisN': 33, 'thisTrialN': 0, 'thisRepN': 33}>
+50.0004 	DATA 	Keypress: up
+50.0164 	EXP 	fixation: autoDraw = False
+50.0164 	EXP 	grating: autoDraw = False
+50.0164 	EXP 	grating: ori = np.float64(0.0)
+50.0164 	EXP 	fixation: autoDraw = True
+50.1501 	EXP 	Device response: <KeyPress from None: t=49.99874710012227, value=up, duration=0.14712509978562593>
+50.5164 	EXP 	Device response: <KeyPress from None: t=50.510984499938786, value=up, duration=None>
+50.5174 	DATA 	Keypress: up
+50.6665 	EXP 	Device response: <KeyPress from None: t=50.510984499938786, value=up, duration=0.15306599996984005>
+50.9987 	INFO 	Keyboard events cleared
+50.9985 	EXP 	grating: autoDraw = True
+51.0320 	EXP 	fixation: autoDraw = False
+51.2984 	EXP 	grating: autoDraw = False
+51.3325 	EXP 	Device response: <KeyPress from None: t=51.3186957007274, value=up, duration=None>
+51.3328 	EXP 	New trial (rep=34, index=0): <Trial 34 (0 in rep 34) data={'thisN': 34, 'thisTrialN': 0, 'thisRepN': 34}>
+51.3342 	DATA 	Keypress: up
+51.3486 	EXP 	fixation: autoDraw = False
+51.3486 	EXP 	grating: autoDraw = False
+51.3486 	EXP 	grating: ori = np.float64(0.0)
+51.3486 	EXP 	fixation: autoDraw = True
+51.5314 	EXP 	Device response: <KeyPress from None: t=51.3186957007274, value=up, duration=0.20164809934794903>
+52.0149 	EXP 	Device response: <KeyPress from None: t=52.0006811004132, value=up, duration=None>
+52.0156 	DATA 	Keypress: up
+52.1808 	EXP 	Device response: <KeyPress from None: t=52.0006811004132, value=up, duration=0.173234099522233>
+52.3489 	INFO 	Keyboard events cleared
+52.3488 	EXP 	grating: autoDraw = True
+52.3640 	EXP 	fixation: autoDraw = False
+52.6640 	EXP 	grating: autoDraw = False
+52.9844 	DATA 	Keypress: up
+52.9974 	EXP 	Device response: <KeyPress from None: t=52.98306170012802, value=up, duration=None>
+52.9978 	EXP 	New trial (rep=35, index=0): <Trial 35 (0 in rep 35) data={'thisN': 35, 'thisTrialN': 0, 'thisRepN': 35}>
+53.0138 	EXP 	fixation: autoDraw = False
+53.0138 	EXP 	grating: autoDraw = False
+53.0138 	EXP 	grating: ori = np.float64(4.0)
+53.0138 	EXP 	fixation: autoDraw = True
+53.1643 	EXP 	Device response: <KeyPress from None: t=52.98306170012802, value=up, duration=0.16909530013799667>
+53.4298 	EXP 	Device response: <KeyPress from None: t=53.426870699971914, value=up, duration=None>
+53.4302 	DATA 	Keypress: up
+53.5971 	EXP 	Device response: <KeyPress from None: t=53.426870699971914, value=up, duration=0.1631020000204444>
+54.0124 	INFO 	Keyboard events cleared
+54.0124 	EXP 	grating: autoDraw = True
+54.0290 	EXP 	fixation: autoDraw = False
+54.2964 	EXP 	Device response: <KeyPress from None: t=54.295220400206745, value=up, duration=None>
+54.2968 	EXP 	New trial (rep=36, index=0): <Trial 36 (0 in rep 36) data={'thisN': 36, 'thisTrialN': 0, 'thisRepN': 36}>
+54.2980 	DATA 	Keypress: up
+54.3124 	EXP 	grating: autoDraw = False
+54.3124 	EXP 	fixation: autoDraw = False
+54.3124 	EXP 	grating: autoDraw = False
+54.3124 	EXP 	grating: ori = np.float64(0.0)
+54.3124 	EXP 	fixation: autoDraw = True
+54.4804 	EXP 	Device response: <KeyPress from None: t=54.295220400206745, value=up, duration=0.1682337997481227>
+54.8454 	EXP 	Device response: <KeyPress from None: t=54.842101300135255, value=up, duration=None>
+54.8463 	DATA 	Keypress: up
+54.9947 	EXP 	Device response: <KeyPress from None: t=54.842101300135255, value=up, duration=0.15235740039497614>
+55.3111 	INFO 	Keyboard events cleared
+55.3111 	EXP 	grating: autoDraw = True
+55.3276 	EXP 	fixation: autoDraw = False
+55.6106 	EXP 	grating: autoDraw = False
+55.6617 	EXP 	Device response: <KeyPress from None: t=55.646868800744414, value=up, duration=None>
+55.6621 	EXP 	New trial (rep=37, index=0): <Trial 37 (0 in rep 37) data={'thisN': 37, 'thisTrialN': 0, 'thisRepN': 37}>
+55.6637 	DATA 	Keypress: up
+55.6774 	EXP 	fixation: autoDraw = False
+55.6774 	EXP 	grating: autoDraw = False
+55.6774 	EXP 	grating: ori = np.float64(0.0)
+55.6774 	EXP 	fixation: autoDraw = True
+55.7947 	EXP 	Device response: <KeyPress from None: t=55.646868800744414, value=up, duration=0.1452642995864153>
+56.1105 	EXP 	Device response: <KeyPress from None: t=56.09515730012208, value=up, duration=None>
+56.1113 	DATA 	Keypress: up
+56.2606 	EXP 	Device response: <KeyPress from None: t=56.09515730012208, value=up, duration=0.15614339988678694>
+56.6769 	INFO 	Keyboard events cleared
+56.6767 	EXP 	grating: autoDraw = True
+56.6935 	EXP 	fixation: autoDraw = False
+56.8602 	DATA 	Keypress: down
+56.8763 	EXP 	Device response: <KeyPress from None: t=56.859770900569856, value=down, duration=None>
+56.8764 	EXP 	New trial (rep=38, index=0): <Trial 38 (0 in rep 38) data={'thisN': 38, 'thisTrialN': 0, 'thisRepN': 38}>
+56.8926 	EXP 	fixation: autoDraw = False
+56.8926 	EXP 	grating: autoDraw = False
+56.8926 	EXP 	grating: ori = np.float64(0.0)
+56.8926 	EXP 	fixation: autoDraw = True
+57.0601 	EXP 	Device response: <KeyPress from None: t=56.859770900569856, value=down, duration=0.18687349930405617>
+57.3287 	EXP 	Device response: <KeyPress from None: t=57.32302930019796, value=down, duration=None>
+57.3300 	DATA 	Keypress: down
+57.4925 	EXP 	Device response: <KeyPress from None: t=57.32302930019796, value=down, duration=0.16341300029307604>
+57.8754 	INFO 	Keyboard events cleared
+57.8753 	EXP 	grating: autoDraw = True
+57.8921 	EXP 	fixation: autoDraw = False
+58.1417 	EXP 	Device response: <KeyPress from None: t=58.13212030008435, value=down, duration=None>
+58.1418 	EXP 	New trial (rep=39, index=0): <Trial 39 (0 in rep 39) data={'thisN': 39, 'thisTrialN': 0, 'thisRepN': 39}>
+58.1425 	DATA 	Keypress: down
+58.1581 	EXP 	fixation: autoDraw = False
+58.1581 	EXP 	grating: autoDraw = False
+58.1581 	EXP 	grating: ori = np.float64(0.0)
+58.1581 	EXP 	fixation: autoDraw = True
+58.2756 	EXP 	Device response: <KeyPress from None: t=58.13212030008435, value=down, duration=0.14282780047506094>
+58.5765 	DATA 	Keypress: down
+58.5926 	EXP 	Device response: <KeyPress from None: t=58.57577920053154, value=down, duration=None>
+58.7745 	EXP 	Device response: <KeyPress from None: t=58.57577920053154, value=down, duration=0.18952619936317205>
+59.1408 	INFO 	Keyboard events cleared
+59.1408 	EXP 	grating: autoDraw = True
+59.1576 	EXP 	fixation: autoDraw = False
+59.4404 	EXP 	grating: autoDraw = False
+59.5243 	EXP 	Device response: <KeyPress from None: t=59.51352120004594, value=down, duration=None>
+59.5246 	EXP 	New trial (rep=40, index=0): <Trial 40 (0 in rep 40) data={'thisN': 40, 'thisTrialN': 0, 'thisRepN': 40}>
+59.5256 	DATA 	Keypress: down
+59.5405 	EXP 	fixation: autoDraw = False
+59.5405 	EXP 	grating: autoDraw = False
+59.5405 	EXP 	grating: ori = np.float64(3.0)
+59.5405 	EXP 	fixation: autoDraw = True
+59.7074 	EXP 	Device response: <KeyPress from None: t=59.51352120004594, value=down, duration=0.17791470047086477>
+60.0234 	EXP 	Device response: <KeyPress from None: t=60.01324830017984, value=down, duration=None>
+60.0239 	DATA 	Keypress: down
+60.1736 	EXP 	Device response: <KeyPress from None: t=60.01324830017984, value=down, duration=0.1482343003153801>
+60.5396 	INFO 	Keyboard events cleared
+60.5395 	EXP 	grating: autoDraw = True
+60.5563 	EXP 	fixation: autoDraw = False
+60.8393 	EXP 	grating: autoDraw = False
+60.9561 	EXP 	Device response: <KeyPress from None: t=60.94968040008098, value=down, duration=None>
+60.9563 	EXP 	New trial (rep=41, index=0): <Trial 41 (0 in rep 41) data={'thisN': 41, 'thisTrialN': 0, 'thisRepN': 41}>
+60.9573 	DATA 	Keypress: down
+60.9724 	EXP 	fixation: autoDraw = False
+60.9724 	EXP 	grating: autoDraw = False
+60.9724 	EXP 	grating: ori = np.float64(0.0)
+60.9724 	EXP 	fixation: autoDraw = True
+61.1232 	EXP 	Device response: <KeyPress from None: t=60.94968040008098, value=down, duration=0.15905450005084276>
+61.4220 	EXP 	Device response: <KeyPress from None: t=61.4153792001307, value=down, duration=None>
+61.4225 	DATA 	Keypress: down
+61.6058 	EXP 	Device response: <KeyPress from None: t=61.4153792001307, value=down, duration=0.17507509980350733>
+61.9717 	INFO 	Keyboard events cleared
+61.9715 	EXP 	fixation: autoDraw = False
+61.9715 	EXP 	grating: autoDraw = True
+62.2708 	EXP 	grating: autoDraw = False
+62.5384 	EXP 	Device response: <KeyPress from None: t=62.5274440003559, value=up, duration=None>
+62.5388 	EXP 	New trial (rep=42, index=0): <Trial 42 (0 in rep 42) data={'thisN': 42, 'thisTrialN': 0, 'thisRepN': 42}>
+62.5401 	DATA 	Keypress: up
+62.5541 	EXP 	fixation: autoDraw = False
+62.5541 	EXP 	grating: autoDraw = False
+62.5541 	EXP 	grating: ori = np.float64(-5.0)
+62.5541 	EXP 	fixation: autoDraw = True
+62.7544 	EXP 	Device response: <KeyPress from None: t=62.5274440003559, value=up, duration=0.22024579998105764>
+63.0703 	EXP 	Device response: <KeyPress from None: t=63.058724200353026, value=up, duration=None>
+63.0711 	DATA 	Keypress: up
+63.3040 	EXP 	Device response: <KeyPress from None: t=63.058724200353026, value=up, duration=0.23185249976813793>
+63.5532 	INFO 	Keyboard events cleared
+63.5531 	EXP 	grating: autoDraw = True
+63.5693 	EXP 	fixation: autoDraw = False
+63.8365 	EXP 	Device response: <KeyPress from None: t=63.832275200635195, value=down, duration=None>
+63.8368 	EXP 	New trial (rep=43, index=0): <Trial 43 (0 in rep 43) data={'thisN': 43, 'thisTrialN': 0, 'thisRepN': 43}>
+63.8380 	DATA 	Keypress: down
+63.8530 	EXP 	grating: autoDraw = False
+63.8530 	EXP 	fixation: autoDraw = False
+63.8530 	EXP 	grating: autoDraw = False
+63.8530 	EXP 	grating: ori = np.float64(0.0)
+63.8530 	EXP 	fixation: autoDraw = True
+64.0358 	EXP 	Device response: <KeyPress from None: t=63.832275200635195, value=down, duration=0.1970287999138236>
+64.3857 	EXP 	Device response: <KeyPress from None: t=64.3836507005617, value=down, duration=None>
+64.3861 	DATA 	Keypress: down
+64.5858 	EXP 	Device response: <KeyPress from None: t=64.3836507005617, value=down, duration=0.19844659976661205>
+64.8524 	INFO 	Keyboard events cleared
+64.8522 	EXP 	fixation: autoDraw = False
+64.8522 	EXP 	grating: autoDraw = True
+65.1518 	EXP 	grating: autoDraw = False
+65.3184 	EXP 	Device response: <KeyPress from None: t=65.31752550043166, value=down, duration=None>
+65.3185 	EXP 	New trial (rep=44, index=0): <Trial 44 (0 in rep 44) data={'thisN': 44, 'thisTrialN': 0, 'thisRepN': 44}>
+65.3191 	DATA 	Keypress: down
+65.3346 	EXP 	fixation: autoDraw = False
+65.3346 	EXP 	grating: autoDraw = False
+65.3346 	EXP 	grating: ori = np.float64(3.0)
+65.3346 	EXP 	fixation: autoDraw = True
+65.5184 	EXP 	Device response: <KeyPress from None: t=65.31752550043166, value=down, duration=0.1984705002978444>
+65.9347 	EXP 	Device response: <KeyPress from None: t=65.93459350056946, value=down, duration=None>
+65.9352 	DATA 	Keypress: down
+66.1015 	EXP 	Device response: <KeyPress from None: t=65.93459350056946, value=down, duration=0.1621730998158455>
+66.3338 	INFO 	Keyboard events cleared
+66.3336 	EXP 	grating: autoDraw = True
+66.3507 	EXP 	fixation: autoDraw = False
+66.6334 	EXP 	grating: autoDraw = False
+66.9169 	EXP 	Device response: <KeyPress from None: t=66.9051338005811, value=down, duration=None>
+66.9172 	EXP 	New trial (rep=45, index=0): <Trial 45 (0 in rep 45) data={'thisN': 45, 'thisTrialN': 0, 'thisRepN': 45}>
+66.9183 	DATA 	Keypress: down
+66.9334 	EXP 	fixation: autoDraw = False
+66.9334 	EXP 	grating: autoDraw = False
+66.9334 	EXP 	grating: ori = np.float64(-3.0)
+66.9334 	EXP 	fixation: autoDraw = True
+67.0998 	EXP 	Device response: <KeyPress from None: t=66.9051338005811, value=down, duration=0.19168309960514307>
+67.4325 	EXP 	Device response: <KeyPress from None: t=67.43193010054529, value=down, duration=None>
+67.4330 	DATA 	Keypress: down
+67.6327 	EXP 	Device response: <KeyPress from None: t=67.43193010054529, value=down, duration=0.19533600006252527>
+67.9321 	INFO 	Keyboard events cleared
+67.9320 	EXP 	fixation: autoDraw = False
+67.9320 	EXP 	grating: autoDraw = True
+68.2318 	EXP 	grating: autoDraw = False
+68.4821 	EXP 	Device response: <KeyPress from None: t=68.47205850016326, value=down, duration=None>
+68.4824 	EXP 	New trial (rep=46, index=0): <Trial 46 (0 in rep 46) data={'thisN': 46, 'thisTrialN': 0, 'thisRepN': 46}>
+68.4834 	DATA 	Keypress: down
+68.4983 	EXP 	fixation: autoDraw = False
+68.4983 	EXP 	grating: autoDraw = False
+68.4983 	EXP 	grating: ori = np.float64(1.0)
+68.4983 	EXP 	fixation: autoDraw = True
+68.6654 	EXP 	Device response: <KeyPress from None: t=68.47205850016326, value=down, duration=0.1907929005101323>
+69.0149 	EXP 	Device response: <KeyPress from None: t=69.010029300116, value=down, duration=None>
+69.0155 	DATA 	Keypress: down
+69.1981 	EXP 	Device response: <KeyPress from None: t=69.010029300116, value=down, duration=0.1797350998967886>
+69.4977 	INFO 	Keyboard events cleared
+69.4975 	EXP 	grating: autoDraw = True
+69.5144 	EXP 	fixation: autoDraw = False
+69.7970 	EXP 	grating: autoDraw = False
+69.9635 	EXP 	Device response: <KeyPress from None: t=69.94804980047047, value=down, duration=None>
+69.9637 	EXP 	New trial (rep=47, index=0): <Trial 47 (0 in rep 47) data={'thisN': 47, 'thisTrialN': 0, 'thisRepN': 47}>
+69.9644 	DATA 	Keypress: down
+69.9802 	EXP 	fixation: autoDraw = False
+69.9802 	EXP 	grating: autoDraw = False
+69.9802 	EXP 	grating: ori = np.float64(-4.0)
+69.9802 	EXP 	fixation: autoDraw = True
+70.1306 	EXP 	Device response: <KeyPress from None: t=69.94804980047047, value=down, duration=0.17364230006933212>
+70.6127 	EXP 	Device response: <KeyPress from None: t=70.61201880034059, value=down, duration=None>
+70.6132 	DATA 	Keypress: down
+70.8141 	EXP 	Device response: <KeyPress from None: t=70.61201880034059, value=down, duration=0.19144649989902973>
+70.9792 	INFO 	Keyboard events cleared
+70.9791 	EXP 	fixation: autoDraw = False
+70.9791 	EXP 	grating: autoDraw = True
+71.2788 	EXP 	grating: autoDraw = False
+71.7465 	EXP 	Device response: <KeyPress from None: t=71.73868469987065, value=down, duration=None>
+71.7470 	EXP 	New trial (rep=48, index=0): <Trial 48 (0 in rep 48) data={'thisN': 48, 'thisTrialN': 0, 'thisRepN': 48}>
+71.7486 	DATA 	Keypress: down
+71.7615 	EXP 	fixation: autoDraw = False
+71.7615 	EXP 	grating: autoDraw = False
+71.7615 	EXP 	grating: ori = np.float64(3.0)
+71.7615 	EXP 	fixation: autoDraw = True
+71.9281 	EXP 	Device response: <KeyPress from None: t=71.73868469987065, value=down, duration=0.1790136005729437>
+72.3278 	EXP 	Device response: <KeyPress from None: t=72.32683929987252, value=down, duration=None>
+72.3284 	DATA 	Keypress: down
+72.4775 	EXP 	Device response: <KeyPress from None: t=72.32683929987252, value=down, duration=0.14365570060908794>
+72.7605 	INFO 	Keyboard events cleared
+72.7604 	EXP 	grating: autoDraw = True
+72.7771 	EXP 	fixation: autoDraw = False
+73.0600 	EXP 	grating: autoDraw = False
+73.7264 	EXP 	Device response: <KeyPress from None: t=73.71884870063514, value=down, duration=None>
+73.7266 	EXP 	New trial (rep=49, index=0): <Trial 49 (0 in rep 49) data={'thisN': 49, 'thisTrialN': 0, 'thisRepN': 49}>
+73.7275 	DATA 	Keypress: down
+73.7427 	EXP 	fixation: autoDraw = False
+73.7427 	EXP 	grating: autoDraw = False
+73.7427 	EXP 	grating: ori = np.float64(1.0)
+73.7427 	EXP 	fixation: autoDraw = True
+73.8929 	EXP 	Device response: <KeyPress from None: t=73.71884870063514, value=down, duration=0.1598268998786807>
+74.4258 	EXP 	Device response: <KeyPress from None: t=74.42260779999197, value=down, duration=None>
+74.4265 	DATA 	Keypress: down
+74.5922 	EXP 	Device response: <KeyPress from None: t=74.42260779999197, value=down, duration=0.16928280051797628>
+74.7419 	INFO 	Keyboard events cleared
+74.7418 	EXP 	fixation: autoDraw = False
+74.7418 	EXP 	grating: autoDraw = True
+75.0417 	EXP 	grating: autoDraw = False
+75.7578 	EXP 	Device response: <KeyPress from None: t=75.74738380033523, value=down, duration=None>
+75.7580 	EXP 	New trial (rep=50, index=0): <Trial 50 (0 in rep 50) data={'thisN': 50, 'thisTrialN': 0, 'thisRepN': 50}>
+75.7586 	DATA 	Keypress: down
+75.7744 	EXP 	fixation: autoDraw = False
+75.7744 	EXP 	grating: autoDraw = False
+75.7744 	EXP 	grating: ori = np.float64(0.0)
+75.7744 	EXP 	fixation: autoDraw = True
+75.9411 	EXP 	Device response: <KeyPress from None: t=75.74738380033523, value=down, duration=0.18776930030435324>
+76.3573 	EXP 	Device response: <KeyPress from None: t=76.35054330062121, value=down, duration=None>
+76.3580 	DATA 	Keypress: down
+76.4903 	EXP 	Device response: <KeyPress from None: t=76.35054330062121, value=down, duration=0.1256836000829935>
+76.7732 	INFO 	Keyboard events cleared
+76.7731 	EXP 	grating: autoDraw = True
+76.7898 	EXP 	fixation: autoDraw = False
+77.0727 	EXP 	grating: autoDraw = False
+77.5224 	EXP 	Device response: <KeyPress from None: t=77.51936249993742, value=down, duration=None>
+77.5226 	EXP 	New trial (rep=51, index=0): <Trial 51 (0 in rep 51) data={'thisN': 51, 'thisTrialN': 0, 'thisRepN': 51}>
+77.5231 	DATA 	Keypress: down
+77.5390 	EXP 	fixation: autoDraw = False
+77.5390 	EXP 	grating: autoDraw = False
+77.5390 	EXP 	grating: ori = np.float64(-3.0)
+77.5390 	EXP 	fixation: autoDraw = True
+77.6724 	EXP 	Device response: <KeyPress from None: t=77.51936249993742, value=down, duration=0.14814940001815557>
+78.1385 	EXP 	Device response: <KeyPress from None: t=78.12643900047988, value=down, duration=None>
+78.1390 	DATA 	Keypress: down
+78.2385 	EXP 	Device response: <KeyPress from None: t=78.12643900047988, value=down, duration=0.10043330024927855>
+78.5216 	INFO 	Keyboard events cleared
+78.5215 	EXP 	grating: autoDraw = True
+78.5381 	EXP 	fixation: autoDraw = False
+78.8210 	EXP 	grating: autoDraw = False
+78.9212 	EXP 	Device response: <KeyPress from None: t=78.91869030054659, value=down, duration=None>
+78.9215 	EXP 	New trial (rep=52, index=0): <Trial 52 (0 in rep 52) data={'thisN': 52, 'thisTrialN': 0, 'thisRepN': 52}>
+78.9223 	DATA 	Keypress: down
+78.9377 	EXP 	fixation: autoDraw = False
+78.9377 	EXP 	grating: autoDraw = False
+78.9377 	EXP 	grating: ori = np.float64(-2.0)
+78.9377 	EXP 	fixation: autoDraw = True
+79.0876 	EXP 	Device response: <KeyPress from None: t=78.91869030054659, value=down, duration=0.16658949945122004>
+79.4042 	EXP 	Device response: <KeyPress from None: t=79.38901920057833, value=down, duration=None>
+79.4048 	DATA 	Keypress: down
+79.5707 	EXP 	Device response: <KeyPress from None: t=79.38901920057833, value=down, duration=0.16976349987089634>
+79.9370 	INFO 	Keyboard events cleared
+79.9368 	EXP 	grating: autoDraw = True
+79.9533 	EXP 	fixation: autoDraw = False
+80.1368 	EXP 	Device response: <KeyPress from None: t=80.12712169997394, value=down, duration=None>
+80.1371 	EXP 	New trial (rep=53, index=0): <Trial 53 (0 in rep 53) data={'thisN': 53, 'thisTrialN': 0, 'thisRepN': 53}>
+80.1379 	DATA 	Keypress: down
+80.1530 	EXP 	fixation: autoDraw = False
+80.1530 	EXP 	grating: autoDraw = False
+80.1530 	EXP 	grating: ori = np.float64(1.0)
+80.1530 	EXP 	fixation: autoDraw = True
+80.2700 	EXP 	Device response: <KeyPress from None: t=80.12712169997394, value=down, duration=0.13984630070626736>
+80.6861 	EXP 	Device response: <KeyPress from None: t=80.68092710059136, value=down, duration=None>
+80.6866 	DATA 	Keypress: down
+80.8691 	EXP 	Device response: <KeyPress from None: t=80.68092710059136, value=down, duration=0.18621649965643883>
+81.1522 	INFO 	Keyboard events cleared
+81.1521 	EXP 	fixation: autoDraw = False
+81.1521 	EXP 	grating: autoDraw = True
+81.4517 	EXP 	grating: autoDraw = False
+81.4520 	EXP 	Device response: <KeyPress from None: t=81.44704920053482, value=down, duration=None>
+81.4521 	EXP 	New trial (rep=54, index=0): <Trial 54 (0 in rep 54) data={'thisN': 54, 'thisTrialN': 0, 'thisRepN': 54}>
+81.4527 	DATA 	Keypress: down
+81.4684 	EXP 	fixation: autoDraw = False
+81.4684 	EXP 	grating: autoDraw = False
+81.4684 	EXP 	grating: ori = np.float64(3.0)
+81.4684 	EXP 	fixation: autoDraw = True
+81.6519 	EXP 	Device response: <KeyPress from None: t=81.44704920053482, value=down, duration=0.19868719950318336>
+82.0014 	EXP 	Device response: <KeyPress from None: t=81.99912170041353, value=down, duration=None>
+82.0020 	DATA 	Keypress: down
+82.1348 	EXP 	Device response: <KeyPress from None: t=81.99912170041353, value=down, duration=0.13418320007622242>
+82.4675 	INFO 	Keyboard events cleared
+82.4675 	EXP 	fixation: autoDraw = False
+82.4675 	EXP 	grating: autoDraw = True
+82.7673 	EXP 	grating: autoDraw = False
+82.8181 	EXP 	Device response: <KeyPress from None: t=82.81730169989169, value=down, duration=None>
+82.8184 	EXP 	New trial (rep=55, index=0): <Trial 55 (0 in rep 55) data={'thisN': 55, 'thisTrialN': 0, 'thisRepN': 55}>
+82.8195 	DATA 	Keypress: down
+82.8340 	EXP 	fixation: autoDraw = False
+82.8340 	EXP 	grating: autoDraw = False
+82.8340 	EXP 	grating: ori = np.float64(0.0)
+82.8340 	EXP 	fixation: autoDraw = True
+83.0007 	EXP 	Device response: <KeyPress from None: t=82.81730169989169, value=down, duration=0.16680810041725636>
+83.4178 	DATA 	Keypress: down
+83.4339 	EXP 	Device response: <KeyPress from None: t=83.41678470000625, value=down, duration=None>
+83.6166 	EXP 	Device response: <KeyPress from None: t=83.41678470000625, value=down, duration=0.18953440058976412>
+83.8329 	INFO 	Keyboard events cleared
+83.8328 	EXP 	grating: autoDraw = True
+83.8495 	EXP 	fixation: autoDraw = False
+84.0662 	EXP 	Device response: <KeyPress from None: t=84.0638338001445, value=down, duration=None>
+84.0663 	EXP 	New trial (rep=56, index=0): <Trial 56 (0 in rep 56) data={'thisN': 56, 'thisTrialN': 0, 'thisRepN': 56}>
+84.0675 	DATA 	Keypress: down
+84.0825 	EXP 	fixation: autoDraw = False
+84.0825 	EXP 	grating: autoDraw = False
+84.0825 	EXP 	grating: ori = np.float64(0.0)
+84.0825 	EXP 	fixation: autoDraw = True
+84.2159 	EXP 	Device response: <KeyPress from None: t=84.0638338001445, value=down, duration=0.1467773001641035>
+84.5492 	EXP 	Device response: <KeyPress from None: t=84.53805490024388, value=up, duration=None>
+84.5499 	DATA 	Keypress: up
+84.7656 	EXP 	Device response: <KeyPress from None: t=84.53805490024388, value=up, duration=0.22263099998235703>
+85.0816 	INFO 	Keyboard events cleared
+85.0816 	EXP 	fixation: autoDraw = False
+85.0816 	EXP 	grating: autoDraw = True
+85.1984 	EXP 	Device response: <KeyPress from None: t=85.18837000057101, value=up, duration=None>
+85.1986 	EXP 	New trial (rep=57, index=0): <Trial 57 (0 in rep 57) data={'thisN': 57, 'thisTrialN': 0, 'thisRepN': 57}>
+85.1993 	DATA 	Keypress: up
+85.2149 	EXP 	fixation: autoDraw = False
+85.2149 	EXP 	grating: autoDraw = False
+85.2149 	EXP 	grating: ori = np.float64(4.0)
+85.2149 	EXP 	fixation: autoDraw = True
+85.3980 	EXP 	Device response: <KeyPress from None: t=85.18837000057101, value=up, duration=0.19473829958587885>
+85.7478 	EXP 	Device response: <KeyPress from None: t=85.7426396002993, value=up, duration=None>
+85.7483 	DATA 	Keypress: up
+85.9144 	EXP 	Device response: <KeyPress from None: t=85.7426396002993, value=up, duration=0.1647282000631094>
+86.1974 	INFO 	Keyboard events cleared
+86.1973 	EXP 	grating: autoDraw = True
+86.2142 	EXP 	fixation: autoDraw = False
+86.2148 	EXP 	Device response: <KeyPress from None: t=86.20168380066752, value=up, duration=None>
+86.2152 	EXP 	New trial (rep=58, index=0): <Trial 58 (0 in rep 58) data={'thisN': 58, 'thisTrialN': 0, 'thisRepN': 58}>
+86.2160 	DATA 	Keypress: up
+86.2306 	EXP 	fixation: autoDraw = False
+86.2306 	EXP 	grating: autoDraw = False
+86.2306 	EXP 	grating: ori = np.float64(2.0)
+86.2306 	EXP 	fixation: autoDraw = True
+86.3807 	EXP 	Device response: <KeyPress from None: t=86.20168380066752, value=up, duration=0.16280819941312075>
+86.6970 	EXP 	Device response: <KeyPress from None: t=86.69096820056438, value=up, duration=None>
+86.6976 	DATA 	Keypress: up
+86.8803 	EXP 	Device response: <KeyPress from None: t=86.69096820056438, value=up, duration=0.17696059960871935>
+87.2135 	EXP 	Device response: <KeyPress from None: t=87.20955820009112, value=up, duration=None>
+87.2142 	DATA 	Keypress: up
+87.2298 	INFO 	Keyboard events cleared
+87.2297 	EXP 	fixation: autoDraw = False
+87.2297 	EXP 	grating: autoDraw = True
+87.4129 	EXP 	Device response: <KeyPress from None: t=87.20955820009112, value=up, duration=0.18985330034047365>
+87.5297 	EXP 	grating: autoDraw = False
+87.7632 	EXP 	Device response: <KeyPress from None: t=87.75562230031937, value=up, duration=None>
+87.7634 	EXP 	New trial (rep=59, index=0): <Trial 59 (0 in rep 59) data={'thisN': 59, 'thisTrialN': 0, 'thisRepN': 59}>
+87.7647 	DATA 	Keypress: up
+87.7794 	EXP 	fixation: autoDraw = False
+87.7794 	EXP 	grating: autoDraw = False
+87.7794 	EXP 	grating: ori = np.float64(0.0)
+87.7794 	EXP 	fixation: autoDraw = True
+87.9460 	EXP 	Device response: <KeyPress from None: t=87.75562230031937, value=up, duration=0.18676009960472584>
+88.3294 	EXP 	Device response: <KeyPress from None: t=88.3186168000102, value=up, duration=None>
+88.3305 	DATA 	Keypress: up
+88.5120 	EXP 	Device response: <KeyPress from None: t=88.3186168000102, value=up, duration=0.18129900004714727>
+88.7781 	INFO 	Keyboard events cleared
+88.7781 	EXP 	grating: autoDraw = True
+88.7947 	EXP 	fixation: autoDraw = False
+88.7949 	EXP 	Device response: <KeyPress from None: t=88.7843050006777, value=down, duration=None>
+88.7950 	EXP 	New trial (rep=60, index=0): <Trial 60 (0 in rep 60) data={'thisN': 60, 'thisTrialN': 0, 'thisRepN': 60}>
+88.7955 	DATA 	Keypress: down
+88.8114 	EXP 	fixation: autoDraw = False
+88.8114 	EXP 	grating: autoDraw = False
+88.8114 	EXP 	grating: ori = np.float64(0.0)
+88.8114 	EXP 	fixation: autoDraw = True
+88.9790 	EXP 	Device response: <KeyPress from None: t=88.7843050006777, value=down, duration=0.19118359964340925>
+89.4775 	EXP 	Device response: <KeyPress from None: t=89.46468520071357, value=down, duration=None>
+89.4780 	DATA 	Keypress: down
+89.6276 	EXP 	Device response: <KeyPress from None: t=89.46468520071357, value=down, duration=0.14691049978137016>
+89.8105 	INFO 	Keyboard events cleared
+89.8104 	EXP 	grating: autoDraw = True
+89.8274 	EXP 	fixation: autoDraw = False
+89.9773 	EXP 	Device response: <KeyPress from None: t=89.97618050035089, value=down, duration=None>
+89.9775 	EXP 	New trial (rep=61, index=0): <Trial 61 (0 in rep 61) data={'thisN': 61, 'thisTrialN': 0, 'thisRepN': 61}>
+89.9784 	DATA 	Keypress: down
+89.9937 	EXP 	fixation: autoDraw = False
+89.9937 	EXP 	grating: autoDraw = False
+89.9937 	EXP 	grating: ori = np.float64(0.0)
+89.9937 	EXP 	fixation: autoDraw = True
+90.1605 	EXP 	Device response: <KeyPress from None: t=89.97618050035089, value=down, duration=0.17350680008530617>
+90.6439 	EXP 	Device response: <KeyPress from None: t=90.63821040000767, value=down, duration=None>
+90.6454 	DATA 	Keypress: down
+90.7931 	EXP 	Device response: <KeyPress from None: t=90.63821040000767, value=down, duration=0.13918300066143274>
+90.9931 	INFO 	Keyboard events cleared
+90.9929 	EXP 	fixation: autoDraw = False
+90.9929 	EXP 	grating: autoDraw = True
+91.2926 	EXP 	grating: autoDraw = False
+91.3756 	EXP 	Device response: <KeyPress from None: t=91.37250910047442, value=down, duration=None>
+91.3758 	EXP 	New trial (rep=62, index=0): <Trial 62 (0 in rep 62) data={'thisN': 62, 'thisTrialN': 0, 'thisRepN': 62}>
+91.3767 	DATA 	Keypress: down
+91.3920 	EXP 	fixation: autoDraw = False
+91.3920 	EXP 	grating: autoDraw = False
+91.3920 	EXP 	grating: ori = np.float64(1.0)
+91.3920 	EXP 	fixation: autoDraw = True
+91.5955 	EXP 	Device response: <KeyPress from None: t=91.37250910047442, value=down, duration=0.20825929939746857>
+91.7928 	EXP 	Device response: <KeyPress from None: t=91.79156820010394, value=up, duration=None>
+91.7945 	DATA 	Keypress: up
+92.0251 	EXP 	Device response: <KeyPress from None: t=91.79156820010394, value=up, duration=0.22982520051300526>
+92.3919 	INFO 	Keyboard events cleared
+92.3918 	EXP 	fixation: autoDraw = False
+92.3918 	EXP 	grating: autoDraw = True
+92.5085 	EXP 	Device response: <KeyPress from None: t=92.49562459997833, value=up, duration=None>
+92.5090 	EXP 	New trial (rep=63, index=0): <Trial 63 (0 in rep 63) data={'thisN': 63, 'thisTrialN': 0, 'thisRepN': 63}>
+92.5106 	DATA 	Keypress: up
+92.5246 	EXP 	fixation: autoDraw = False
+92.5246 	EXP 	grating: autoDraw = False
+92.5246 	EXP 	grating: ori = np.float64(3.0)
+92.5246 	EXP 	fixation: autoDraw = True
+92.6747 	EXP 	Device response: <KeyPress from None: t=92.49562459997833, value=up, duration=0.17733560036867857>
+93.0083 	EXP 	Device response: <KeyPress from None: t=92.99599620047957, value=up, duration=None>
+93.0105 	DATA 	Keypress: up
+93.1419 	EXP 	Device response: <KeyPress from None: t=92.99599620047957, value=up, duration=0.139525200240314>
+93.5234 	INFO 	Keyboard events cleared
+93.5233 	EXP 	grating: autoDraw = True
+93.5399 	EXP 	fixation: autoDraw = False
+93.5737 	EXP 	Device response: <KeyPress from None: t=93.55881480034441, value=up, duration=None>
+93.5739 	EXP 	New trial (rep=64, index=0): <Trial 64 (0 in rep 64) data={'thisN': 64, 'thisTrialN': 0, 'thisRepN': 64}>
+93.5747 	DATA 	Keypress: up
+93.5901 	EXP 	fixation: autoDraw = False
+93.5901 	EXP 	grating: autoDraw = False
+93.5901 	EXP 	grating: ori = np.float64(4.0)
+93.5901 	EXP 	fixation: autoDraw = True
+93.7416 	EXP 	Device response: <KeyPress from None: t=93.55881480034441, value=up, duration=0.16923880018293858>
+94.1069 	EXP 	Device response: <KeyPress from None: t=94.09368780069053, value=up, duration=None>
+94.1079 	DATA 	Keypress: up
+94.2736 	EXP 	Device response: <KeyPress from None: t=94.09368780069053, value=up, duration=0.17657359968870878>
+94.5397 	EXP 	Device response: <KeyPress from None: t=94.53373150061816, value=down, duration=None>
+94.5409 	DATA 	Keypress: down
+94.5895 	INFO 	Keyboard events cleared
+94.5894 	EXP 	fixation: autoDraw = False
+94.5894 	EXP 	grating: autoDraw = True
+94.7560 	EXP 	Device response: <KeyPress from None: t=94.53373150061816, value=down, duration=0.2192250993102789>
+94.8890 	EXP 	grating: autoDraw = False
+95.1405 	EXP 	Device response: <KeyPress from None: t=95.13914550002664, value=down, duration=None>
+95.1410 	EXP 	New trial (rep=65, index=0): <Trial 65 (0 in rep 65) data={'thisN': 65, 'thisTrialN': 0, 'thisRepN': 65}>
+95.1427 	DATA 	Keypress: down
+95.1552 	EXP 	fixation: autoDraw = False
+95.1552 	EXP 	grating: autoDraw = False
+95.1552 	EXP 	grating: ori = np.float64(0.0)
+95.1552 	EXP 	fixation: autoDraw = True
+95.3394 	EXP 	Device response: <KeyPress from None: t=95.13914550002664, value=down, duration=0.19290430005639791>
+95.6385 	EXP 	Device response: <KeyPress from None: t=95.6256798999384, value=down, duration=None>
+95.6394 	DATA 	Keypress: down
+95.8059 	EXP 	Device response: <KeyPress from None: t=95.6256798999384, value=down, duration=0.17358090076595545>
+96.1551 	INFO 	Keyboard events cleared
+96.1549 	EXP 	fixation: autoDraw = False
+96.1549 	EXP 	grating: autoDraw = True
+96.2719 	EXP 	Device response: <KeyPress from None: t=96.2707016998902, value=down, duration=None>
+96.2724 	EXP 	New trial (rep=66, index=0): <Trial 66 (0 in rep 66) data={'thisN': 66, 'thisTrialN': 0, 'thisRepN': 66}>
+96.2741 	DATA 	Keypress: down
+96.2874 	EXP 	fixation: autoDraw = False
+96.2874 	EXP 	grating: autoDraw = False
+96.2874 	EXP 	grating: ori = np.float64(0.0)
+96.2874 	EXP 	fixation: autoDraw = True
+96.4546 	EXP 	Device response: <KeyPress from None: t=96.2707016998902, value=down, duration=0.1786462003365159>
+97.2206 	EXP 	Device response: <KeyPress from None: t=97.2059443006292, value=down, duration=None>
+97.2219 	DATA 	Keypress: down
+97.2866 	INFO 	Keyboard events cleared
+97.2866 	EXP 	grating: autoDraw = True
+97.3035 	EXP 	fixation: autoDraw = False
+97.3709 	EXP 	Device response: <KeyPress from None: t=97.2059443006292, value=down, duration=0.1570162996649742>
+97.5859 	EXP 	grating: autoDraw = False
+98.0369 	EXP 	Device response: <KeyPress from None: t=98.02355170063674, value=down, duration=None>
+98.0373 	EXP 	New trial (rep=67, index=0): <Trial 67 (0 in rep 67) data={'thisN': 67, 'thisTrialN': 0, 'thisRepN': 67}>
+98.0392 	DATA 	Keypress: down
+98.0525 	EXP 	fixation: autoDraw = False
+98.0525 	EXP 	grating: autoDraw = False
+98.0525 	EXP 	grating: ori = np.float64(0.0)
+98.0525 	EXP 	fixation: autoDraw = True
+98.1860 	EXP 	Device response: <KeyPress from None: t=98.02355170063674, value=down, duration=0.1593491993844509>
+98.5186 	EXP 	Device response: <KeyPress from None: t=98.51549490075558, value=up, duration=None>
+98.5192 	DATA 	Keypress: up
+98.7525 	EXP 	Device response: <KeyPress from None: t=98.51549490075558, value=up, duration=0.23089489992707968>
+99.0519 	INFO 	Keyboard events cleared
+99.0517 	EXP 	fixation: autoDraw = False
+99.0517 	EXP 	grating: autoDraw = True
+99.1515 	EXP 	Device response: <KeyPress from None: t=99.13714190013707, value=up, duration=None>
+99.1516 	EXP 	New trial (rep=68, index=0): <Trial 68 (0 in rep 68) data={'thisN': 68, 'thisTrialN': 0, 'thisRepN': 68}>
+99.1524 	DATA 	Keypress: up
+99.1677 	EXP 	fixation: autoDraw = False
+99.1677 	EXP 	grating: autoDraw = False
+99.1677 	EXP 	grating: ori = np.float64(0.0)
+99.1677 	EXP 	fixation: autoDraw = True
+99.2861 	EXP 	Device response: <KeyPress from None: t=99.13714190013707, value=up, duration=0.14819539990276098>
+99.8519 	EXP 	Device response: <KeyPress from None: t=99.84715150017291, value=up, duration=None>
+99.8533 	DATA 	Keypress: up
+100.0178 	EXP 	Device response: <KeyPress from None: t=99.84715150017291, value=up, duration=0.15750540047883987>
+100.1673 	INFO 	Keyboard events cleared
+100.1672 	EXP 	fixation: autoDraw = False
+100.1672 	EXP 	grating: autoDraw = True
+100.4668 	EXP 	grating: autoDraw = False
+100.5672 	EXP 	Device response: <KeyPress from None: t=100.56612890027463, value=up, duration=None>
+100.5675 	EXP 	New trial (rep=69, index=0): <Trial 69 (0 in rep 69) data={'thisN': 69, 'thisTrialN': 0, 'thisRepN': 69}>
+100.5688 	DATA 	Keypress: up
+100.5835 	EXP 	fixation: autoDraw = False
+100.5835 	EXP 	grating: autoDraw = False
+100.5835 	EXP 	grating: ori = np.float64(-3.0)
+100.5835 	EXP 	fixation: autoDraw = True
+100.7333 	EXP 	Device response: <KeyPress from None: t=100.56612890027463, value=up, duration=0.16433720011264086>
+101.1173 	EXP 	Device response: <KeyPress from None: t=101.10607560072094, value=up, duration=None>
+101.1188 	DATA 	Keypress: up
+101.2834 	EXP 	Device response: <KeyPress from None: t=101.10607560072094, value=up, duration=0.17418779991567135>
+101.5829 	INFO 	Keyboard events cleared
+101.5827 	EXP 	fixation: autoDraw = False
+101.5827 	EXP 	grating: autoDraw = True
+101.5997 	EXP 	Device response: <KeyPress from None: t=101.59540390037, value=up, duration=None>
+101.6000 	EXP 	New trial (rep=70, index=0): <Trial 70 (0 in rep 70) data={'thisN': 70, 'thisTrialN': 0, 'thisRepN': 70}>
+101.6013 	DATA 	Keypress: up
+101.6155 	EXP 	fixation: autoDraw = False
+101.6155 	EXP 	grating: autoDraw = False
+101.6155 	EXP 	grating: ori = np.float64(3.0)
+101.6155 	EXP 	fixation: autoDraw = True
+101.7663 	EXP 	Device response: <KeyPress from None: t=101.59540390037, value=up, duration=0.15723690018057823>
+102.1163 	EXP 	Device response: <KeyPress from None: t=102.10853940062225, value=down, duration=None>
+102.1173 	DATA 	Keypress: down
+102.3494 	EXP 	Device response: <KeyPress from None: t=102.10853940062225, value=down, duration=0.22663769964128733>
+102.6150 	INFO 	Keyboard events cleared
+102.6149 	EXP 	fixation: autoDraw = False
+102.6149 	EXP 	grating: autoDraw = True
+102.7319 	EXP 	Device response: <KeyPress from None: t=102.72883060015738, value=down, duration=None>
+102.7322 	EXP 	New trial (rep=71, index=0): <Trial 71 (0 in rep 71) data={'thisN': 71, 'thisTrialN': 0, 'thisRepN': 71}>
+102.7335 	DATA 	Keypress: down
+102.7480 	EXP 	fixation: autoDraw = False
+102.7480 	EXP 	grating: autoDraw = False
+102.7480 	EXP 	grating: ori = np.float64(4.0)
+102.7480 	EXP 	fixation: autoDraw = True
+102.8810 	EXP 	Device response: <KeyPress from None: t=102.72883060015738, value=down, duration=0.1372376000508666>
+103.6476 	EXP 	Device response: <KeyPress from None: t=103.64037939999253, value=down, duration=None>
+103.6484 	DATA 	Keypress: down
+103.7468 	INFO 	Keyboard events cleared
+103.7467 	EXP 	grating: autoDraw = True
+103.7634 	EXP 	fixation: autoDraw = False
+103.8136 	EXP 	Device response: <KeyPress from None: t=103.64037939999253, value=down, duration=0.16008420009166002>
+104.0467 	EXP 	grating: autoDraw = False
+104.2141 	EXP 	Device response: <KeyPress from None: t=104.1997899999842, value=down, duration=None>
+104.2146 	EXP 	New trial (rep=72, index=0): <Trial 72 (0 in rep 72) data={'thisN': 72, 'thisTrialN': 0, 'thisRepN': 72}>
+104.2163 	DATA 	Keypress: down
+104.2300 	EXP 	fixation: autoDraw = False
+104.2300 	EXP 	grating: autoDraw = False
+104.2300 	EXP 	grating: ori = np.float64(0.0)
+104.2300 	EXP 	fixation: autoDraw = True
+104.3470 	EXP 	Device response: <KeyPress from None: t=104.1997899999842, value=down, duration=0.14588240068405867>
+104.6638 	EXP 	Device response: <KeyPress from None: t=104.6489874003455, value=up, duration=None>
+104.6652 	DATA 	Keypress: up
+104.8797 	EXP 	Device response: <KeyPress from None: t=104.6489874003455, value=up, duration=0.220758399926126>
+105.1456 	EXP 	Device response: <KeyPress from None: t=105.14300770033151, value=down, duration=None>
+105.1470 	DATA 	Keypress: down
+105.2290 	INFO 	Keyboard events cleared
+105.2289 	EXP 	grating: autoDraw = True
+105.2453 	EXP 	fixation: autoDraw = False
+105.3288 	EXP 	Device response: <KeyPress from None: t=105.14300770033151, value=down, duration=0.1777251996099949>
+105.5288 	EXP 	grating: autoDraw = False
+105.5295 	EXP 	Device response: <KeyPress from None: t=105.52069400064647, value=up, duration=None>
+105.5300 	EXP 	New trial (rep=73, index=0): <Trial 73 (0 in rep 73) data={'thisN': 73, 'thisTrialN': 0, 'thisRepN': 73}>
+105.5317 	DATA 	Keypress: up
+105.5452 	EXP 	fixation: autoDraw = False
+105.5452 	EXP 	grating: autoDraw = False
+105.5452 	EXP 	grating: ori = np.float64(0.0)
+105.5452 	EXP 	fixation: autoDraw = True
+105.7286 	EXP 	Device response: <KeyPress from None: t=105.52069400064647, value=up, duration=0.19499959982931614>
+105.9449 	EXP 	Device response: <KeyPress from None: t=105.9387623006478, value=down, duration=None>
+105.9457 	DATA 	Keypress: down
+106.0785 	EXP 	Device response: <KeyPress from None: t=105.9387623006478, value=down, duration=0.13673059921711683>
+106.3784 	EXP 	Device response: <KeyPress from None: t=106.36526919994503, value=up, duration=None>
+106.3797 	DATA 	Keypress: up
+106.5446 	INFO 	Keyboard events cleared
+106.5443 	EXP 	fixation: autoDraw = False
+106.5443 	EXP 	grating: autoDraw = True
+106.5616 	EXP 	Device response: <KeyPress from None: t=106.36526919994503, value=up, duration=0.18994890060275793>
+106.7781 	EXP 	Device response: <KeyPress from None: t=106.76688950043172, value=up, duration=None>
+106.7784 	EXP 	New trial (rep=74, index=0): <Trial 74 (0 in rep 74) data={'thisN': 74, 'thisTrialN': 0, 'thisRepN': 74}>
+106.7795 	DATA 	Keypress: up
+106.7938 	EXP 	fixation: autoDraw = False
+106.7938 	EXP 	grating: autoDraw = False
+106.7938 	EXP 	grating: ori = np.float64(0.0)
+106.7938 	EXP 	fixation: autoDraw = True
+106.9114 	EXP 	Device response: <KeyPress from None: t=106.76688950043172, value=up, duration=0.14415069948881865>
+107.2600 	EXP 	Device response: <KeyPress from None: t=107.25841920077801, value=up, duration=None>
+107.2605 	DATA 	Keypress: up
+107.4107 	EXP 	Device response: <KeyPress from None: t=107.25841920077801, value=up, duration=0.1424040999263525>
+107.7805 	DATA 	Keypress: down
+107.7813 	DATA 	Keypress: up
+107.7930 	INFO 	Keyboard events cleared
+107.7928 	EXP 	grating: autoDraw = True
+107.8098 	EXP 	fixation: autoDraw = False
+108.0930 	EXP 	grating: autoDraw = False
+108.2775 	DATA 	Keypress: up
+108.2933 	EXP 	Device response: <KeyPress from None: t=108.27706200070679, value=up, duration=None>
+108.2939 	EXP 	New trial (rep=75, index=0): <Trial 75 (0 in rep 75) data={'thisN': 75, 'thisTrialN': 0, 'thisRepN': 75}>
+108.3094 	EXP 	fixation: autoDraw = False
+108.3094 	EXP 	grating: autoDraw = False
+108.3094 	EXP 	grating: ori = np.float64(-3.0)
+108.3094 	EXP 	fixation: autoDraw = True
+108.4596 	EXP 	Device response: <KeyPress from None: t=108.27706200070679, value=up, duration=0.17327649984508753>
+108.9091 	EXP 	Device response: <KeyPress from None: t=108.89668790064752, value=up, duration=None>
+108.9108 	DATA 	Keypress: up
+109.0757 	EXP 	Device response: <KeyPress from None: t=108.89668790064752, value=up, duration=0.1640305994078517>
+109.3086 	INFO 	Keyboard events cleared
+109.3084 	EXP 	fixation: autoDraw = False
+109.3084 	EXP 	grating: autoDraw = True
+109.4915 	EXP 	Device response: <KeyPress from None: t=109.4776297006756, value=up, duration=None>
+109.4916 	EXP 	New trial (rep=76, index=0): <Trial 76 (0 in rep 76) data={'thisN': 76, 'thisTrialN': 0, 'thisRepN': 76}>
+109.4921 	DATA 	Keypress: up
+109.5075 	EXP 	fixation: autoDraw = False
+109.5075 	EXP 	grating: autoDraw = False
+109.5075 	EXP 	grating: ori = np.float64(-3.0)
+109.5075 	EXP 	fixation: autoDraw = True
+109.6417 	EXP 	Device response: <KeyPress from None: t=109.4776297006756, value=up, duration=0.1556618995964527>
+110.1074 	EXP 	Device response: <KeyPress from None: t=110.09346490073949, value=up, duration=None>
+110.1081 	DATA 	Keypress: up
+110.2580 	EXP 	Device response: <KeyPress from None: t=110.09346490073949, value=up, duration=0.15702009946107864>
+110.5073 	INFO 	Keyboard events cleared
+110.5071 	EXP 	fixation: autoDraw = False
+110.5071 	EXP 	grating: autoDraw = True
+110.6425 	DATA 	Keypress: up
+110.6579 	EXP 	Device response: <KeyPress from None: t=110.6420077001676, value=up, duration=None>
+110.6583 	EXP 	New trial (rep=77, index=0): <Trial 77 (0 in rep 77) data={'thisN': 77, 'thisTrialN': 0, 'thisRepN': 77}>
+110.6732 	EXP 	fixation: autoDraw = False
+110.6732 	EXP 	grating: autoDraw = False
+110.6732 	EXP 	grating: ori = np.float64(0.0)
+110.6732 	EXP 	fixation: autoDraw = True
+110.7907 	EXP 	Device response: <KeyPress from None: t=110.6420077001676, value=up, duration=0.14557140041142702>
+111.2741 	EXP 	Device response: <KeyPress from None: t=111.26430710032582, value=up, duration=None>
+111.2765 	DATA 	Keypress: up
+111.4231 	EXP 	Device response: <KeyPress from None: t=111.26430710032582, value=up, duration=0.15268880035728216>
+111.6726 	INFO 	Keyboard events cleared
+111.6725 	EXP 	fixation: autoDraw = False
+111.6725 	EXP 	grating: autoDraw = True
+111.7901 	EXP 	Device response: <KeyPress from None: t=111.78094210010022, value=up, duration=None>
+111.7905 	EXP 	New trial (rep=78, index=0): <Trial 78 (0 in rep 78) data={'thisN': 78, 'thisTrialN': 0, 'thisRepN': 78}>
+111.7918 	DATA 	Keypress: up
+111.8058 	EXP 	fixation: autoDraw = False
+111.8058 	EXP 	grating: autoDraw = False
+111.8058 	EXP 	grating: ori = np.float64(-4.0)
+111.8058 	EXP 	fixation: autoDraw = True
+112.1564 	EXP 	Device response: <KeyPress from None: t=111.78094210010022, value=up, duration=0.36771610006690025>
+112.4396 	EXP 	Device response: <KeyPress from None: t=112.42846680060029, value=up, duration=None>
+112.4410 	DATA 	Keypress: up
+112.6225 	EXP 	Device response: <KeyPress from None: t=112.42846680060029, value=up, duration=0.19349229987710714>
+112.8053 	INFO 	Keyboard events cleared
+112.8051 	EXP 	grating: autoDraw = True
+112.8217 	EXP 	fixation: autoDraw = False
+112.8382 	EXP 	Device response: <KeyPress from None: t=112.83702869992703, value=down, duration=None>
+112.8387 	EXP 	New trial (rep=79, index=0): <Trial 79 (0 in rep 79) data={'thisN': 79, 'thisTrialN': 0, 'thisRepN': 79}>
+112.8400 	DATA 	Keypress: down
+112.8544 	EXP 	fixation: autoDraw = False
+112.8544 	EXP 	grating: autoDraw = False
+112.8544 	EXP 	grating: ori = np.float64(-2.0)
+112.8544 	EXP 	fixation: autoDraw = True
+113.0550 	EXP 	Device response: <KeyPress from None: t=112.83702869992703, value=down, duration=0.21365100052207708>
+113.2547 	EXP 	Device response: <KeyPress from None: t=113.24430279992521, value=down, duration=None>
+113.2552 	DATA 	Keypress: down
+113.3718 	EXP 	Device response: <KeyPress from None: t=113.24430279992521, value=down, duration=0.12343510054051876>
+113.5717 	EXP 	Device response: <KeyPress from None: t=113.55799620039761, value=down, duration=None>
+113.5727 	DATA 	Keypress: down
+113.6545 	EXP 	Device response: <KeyPress from None: t=113.55799620039761, value=down, duration=0.09389679972082376>
+113.8202 	EXP 	Device response: <KeyPress from None: t=113.81003390066326, value=down, duration=None>
+113.8208 	DATA 	Keypress: down
+113.8538 	INFO 	Keyboard events cleared
+113.8537 	EXP 	fixation: autoDraw = False
+113.8537 	EXP 	grating: autoDraw = True
+113.9543 	EXP 	Device response: <KeyPress from None: t=113.81003390066326, value=down, duration=0.132872199639678>
+114.1366 	EXP 	Device response: <KeyPress from None: t=114.1300073005259, value=down, duration=None>
+114.1368 	EXP 	New trial (rep=80, index=0): <Trial 80 (0 in rep 80) data={'thisN': 80, 'thisTrialN': 0, 'thisRepN': 80}>
+114.1375 	DATA 	Keypress: down
+114.1536 	EXP 	grating: autoDraw = False
+114.1536 	EXP 	fixation: autoDraw = False
+114.1536 	EXP 	grating: autoDraw = False
+114.1536 	EXP 	grating: ori = np.float64(0.0)
+114.1536 	EXP 	fixation: autoDraw = True
+114.2541 	EXP 	Device response: <KeyPress from None: t=114.1300073005259, value=down, duration=0.11873709969222546>
+114.4529 	EXP 	Device response: <KeyPress from None: t=114.4376215999946, value=down, duration=None>
+114.4535 	DATA 	Keypress: down
+114.5532 	EXP 	Device response: <KeyPress from None: t=114.4376215999946, value=down, duration=0.1114637004211545>
+114.7527 	EXP 	Device response: <KeyPress from None: t=114.73990390077233, value=down, duration=None>
+114.7533 	DATA 	Keypress: down
+114.8698 	EXP 	Device response: <KeyPress from None: t=114.73990390077233, value=down, duration=0.12080289982259274>
+115.0200 	EXP 	Device response: <KeyPress from None: t=115.0081342998892, value=down, duration=None>
+115.0214 	DATA 	Keypress: down
+115.1191 	EXP 	Device response: <KeyPress from None: t=115.0081342998892, value=down, duration=0.10874890070408583>
+115.1523 	INFO 	Keyboard events cleared
+115.1522 	EXP 	grating: autoDraw = True
+115.1690 	EXP 	fixation: autoDraw = False
+115.2523 	EXP 	Device response: <KeyPress from None: t=115.24145800061524, value=down, duration=None>
+115.2525 	EXP 	New trial (rep=81, index=0): <Trial 81 (0 in rep 81) data={'thisN': 81, 'thisTrialN': 0, 'thisRepN': 81}>
+115.2530 	DATA 	Keypress: down
+115.2687 	EXP 	fixation: autoDraw = False
+115.2687 	EXP 	grating: autoDraw = False
+115.2687 	EXP 	grating: ori = np.float64(4.0)
+115.2687 	EXP 	fixation: autoDraw = True
+115.3521 	EXP 	Device response: <KeyPress from None: t=115.24145800061524, value=down, duration=0.10426970012485981>
+115.5025 	EXP 	Device response: <KeyPress from None: t=115.49695140030235, value=down, duration=None>
+115.5033 	DATA 	Keypress: down
+115.6030 	EXP 	Device response: <KeyPress from None: t=115.49695140030235, value=down, duration=0.09295330010354519>
+115.7567 	DATA 	Keypress: down
+115.7693 	EXP 	Device response: <KeyPress from None: t=115.75377550069243, value=down, duration=None>
+115.8524 	EXP 	Device response: <KeyPress from None: t=115.75377550069243, value=down, duration=0.0915481997653842>
+116.0014 	EXP 	Device response: <KeyPress from None: t=115.99720939993858, value=down, duration=None>
+116.0020 	DATA 	Keypress: down
+116.0855 	EXP 	Device response: <KeyPress from None: t=115.99720939993858, value=down, duration=0.08243810012936592>
+116.2182 	EXP 	Device response: <KeyPress from None: t=116.21139260008931, value=down, duration=None>
+116.2186 	DATA 	Keypress: down
+116.2684 	INFO 	Keyboard events cleared
+116.2681 	EXP 	fixation: autoDraw = False
+116.2681 	EXP 	grating: autoDraw = True
+116.3011 	EXP 	Device response: <KeyPress from None: t=116.21139260008931, value=down, duration=0.07921600062400103>
+116.4352 	EXP 	Device response: <KeyPress from None: t=116.42327580042183, value=down, duration=None>
+116.4355 	EXP 	New trial (rep=82, index=0): <Trial 82 (0 in rep 82) data={'thisN': 82, 'thisTrialN': 0, 'thisRepN': 82}>
+116.4368 	DATA 	Keypress: down
+116.4515 	EXP 	fixation: autoDraw = False
+116.4515 	EXP 	grating: autoDraw = False
+116.4515 	EXP 	grating: ori = np.float64(0.0)
+116.4515 	EXP 	fixation: autoDraw = True
+116.5188 	EXP 	Device response: <KeyPress from None: t=116.42327580042183, value=down, duration=0.09114400018006563>
+116.6343 	EXP 	Device response: <KeyPress from None: t=116.62771419994533, value=down, duration=None>
+116.6354 	DATA 	Keypress: down
+116.7347 	EXP 	Device response: <KeyPress from None: t=116.62771419994533, value=down, duration=0.10027820058166981>
+116.8521 	EXP 	Device response: <KeyPress from None: t=116.84048620052636, value=down, duration=None>
+116.8547 	DATA 	Keypress: down
+116.9340 	EXP 	Device response: <KeyPress from None: t=116.84048620052636, value=down, duration=0.09264579974114895>
+117.0679 	EXP 	Device response: <KeyPress from None: t=117.05990340001881, value=down, duration=None>
+117.0696 	DATA 	Keypress: down
+117.1680 	EXP 	Device response: <KeyPress from None: t=117.05990340001881, value=down, duration=0.10233230050653219>
+117.3008 	EXP 	Device response: <KeyPress from None: t=117.29992360062897, value=down, duration=None>
+117.3015 	DATA 	Keypress: down
+117.4174 	EXP 	Device response: <KeyPress from None: t=117.29992360062897, value=down, duration=0.105082499794662>
+117.4507 	INFO 	Keyboard events cleared
+117.4506 	EXP 	grating: autoDraw = True
+117.4669 	EXP 	fixation: autoDraw = False
+117.5670 	EXP 	Device response: <KeyPress from None: t=117.55746440030634, value=down, duration=None>
+117.5671 	EXP 	New trial (rep=83, index=0): <Trial 83 (0 in rep 83) data={'thisN': 83, 'thisTrialN': 0, 'thisRepN': 83}>
+117.5676 	DATA 	Keypress: down
+117.5831 	EXP 	fixation: autoDraw = False
+117.5831 	EXP 	grating: autoDraw = False
+117.5831 	EXP 	grating: ori = np.float64(0.0)
+117.5831 	EXP 	fixation: autoDraw = True
+117.6840 	EXP 	Device response: <KeyPress from None: t=117.55746440030634, value=down, duration=0.11070059984922409>
+117.8496 	EXP 	Device response: <KeyPress from None: t=117.83640910033137, value=down, duration=None>
+117.8501 	DATA 	Keypress: down
+117.9499 	EXP 	Device response: <KeyPress from None: t=117.83640910033137, value=down, duration=0.1111813997849822>
+118.1332 	EXP 	Device response: <KeyPress from None: t=118.13070130068809, value=down, duration=None>
+118.1345 	DATA 	Keypress: down
+118.2328 	EXP 	Device response: <KeyPress from None: t=118.13070130068809, value=down, duration=0.09735299926251173>
+118.3669 	EXP 	Device response: <KeyPress from None: t=118.35649699997157, value=down, duration=None>
+118.3682 	DATA 	Keypress: down
+118.4665 	EXP 	Device response: <KeyPress from None: t=118.35649699997157, value=down, duration=0.10978660080581903>
+118.5829 	INFO 	Keyboard events cleared
+118.5828 	EXP 	fixation: autoDraw = False
+118.5828 	EXP 	grating: autoDraw = True
+118.6005 	DATA 	Keypress: down
+118.6163 	EXP 	Device response: <KeyPress from None: t=118.59979130048305, value=down, duration=None>
+118.6166 	EXP 	New trial (rep=84, index=0): <Trial 84 (0 in rep 84) data={'thisN': 84, 'thisTrialN': 0, 'thisRepN': 84}>
+118.6324 	EXP 	fixation: autoDraw = False
+118.6324 	EXP 	grating: autoDraw = False
+118.6324 	EXP 	grating: ori = np.float64(2.0)
+118.6324 	EXP 	fixation: autoDraw = True
+118.6996 	EXP 	Device response: <KeyPress from None: t=118.59979130048305, value=down, duration=0.08842660021036863>
+118.8829 	EXP 	Device response: <KeyPress from None: t=118.8679526001215, value=down, duration=None>
+118.8839 	DATA 	Keypress: down
+118.9493 	EXP 	Device response: <KeyPress from None: t=118.8679526001215, value=down, duration=0.08042190037667751>
+119.1319 	EXP 	Device response: <KeyPress from None: t=119.12450850009918, value=down, duration=None>
+119.1322 	DATA 	Keypress: down
+119.1991 	EXP 	Device response: <KeyPress from None: t=119.12450850009918, value=down, duration=0.06364910025149584>
+119.3732 	EXP 	Device response: <KeyPress from None: t=119.36970160063356, value=down, duration=None>
+119.3751 	DATA 	Keypress: down
+119.4485 	EXP 	Device response: <KeyPress from None: t=119.36970160063356, value=down, duration=0.0692825997248292>
+119.6320 	INFO 	Keyboard events cleared
+119.6317 	EXP 	fixation: autoDraw = False
+119.6317 	EXP 	grating: autoDraw = True
+119.6341 	DATA 	Keypress: down
+119.9313 	EXP 	grating: autoDraw = False
+119.9489 	EXP 	Device response: <KeyPress from None: t=119.9481481006369, value=up, duration=None>
+119.9495 	EXP 	New trial (rep=85, index=0): <Trial 85 (0 in rep 85) data={'thisN': 85, 'thisTrialN': 0, 'thisRepN': 85}>
+119.9514 	DATA 	Keypress: up
+119.9646 	EXP 	fixation: autoDraw = False
+119.9646 	EXP 	grating: autoDraw = False
+119.9646 	EXP 	grating: ori = np.float64(2.0)
+119.9646 	EXP 	fixation: autoDraw = True
+120.0641 	EXP 	Device response: <KeyPress from None: t=119.9481481006369, value=up, duration=0.11091579962521791>
+120.2481 	EXP 	Device response: <KeyPress from None: t=120.24781060032547, value=up, duration=None>
+120.2491 	DATA 	Keypress: up
+120.3475 	EXP 	Device response: <KeyPress from None: t=120.24781060032547, value=up, duration=0.09434620011597872>
+120.5645 	EXP 	Device response: <KeyPress from None: t=120.55592010077089, value=up, duration=None>
+120.5654 	DATA 	Keypress: up
+120.6472 	EXP 	Device response: <KeyPress from None: t=120.55592010077089, value=up, duration=0.08560959994792938>
+120.8140 	EXP 	Device response: <KeyPress from None: t=120.80557660013437, value=up, duration=None>
+120.8148 	DATA 	Keypress: up
+120.9136 	EXP 	Device response: <KeyPress from None: t=120.80557660013437, value=up, duration=0.09656579978764057>
+120.9633 	INFO 	Keyboard events cleared
+120.9632 	EXP 	grating: autoDraw = True
+120.9797 	EXP 	fixation: autoDraw = False
+121.0976 	EXP 	Device response: <KeyPress from None: t=121.09230600018054, value=up, duration=None>
+121.0981 	EXP 	New trial (rep=86, index=0): <Trial 86 (0 in rep 86) data={'thisN': 86, 'thisTrialN': 0, 'thisRepN': 86}>
+121.0998 	DATA 	Keypress: up
+121.1136 	EXP 	fixation: autoDraw = False
+121.1136 	EXP 	grating: autoDraw = False
+121.1136 	EXP 	grating: ori = np.float64(0.0)
+121.1136 	EXP 	fixation: autoDraw = True
+121.1805 	EXP 	Device response: <KeyPress from None: t=121.09230600018054, value=up, duration=0.08023579977452755>
+121.3640 	EXP 	Device response: <KeyPress from None: t=121.35191849991679, value=up, duration=None>
+121.3653 	DATA 	Keypress: up
+121.4482 	EXP 	Device response: <KeyPress from None: t=121.35191849991679, value=up, duration=0.08887430001050234>
+121.6295 	EXP 	Device response: <KeyPress from None: t=121.61640700045973, value=up, duration=None>
+121.6299 	DATA 	Keypress: up
+121.7794 	EXP 	Device response: <KeyPress from None: t=121.61640700045973, value=up, duration=0.15941909980028868>
+121.9289 	EXP 	Device response: <KeyPress from None: t=121.9238256001845, value=up, duration=None>
+121.9294 	DATA 	Keypress: up
+122.1122 	INFO 	Keyboard events cleared
+122.1120 	EXP 	grating: autoDraw = True
+122.1291 	EXP 	fixation: autoDraw = False
+122.2120 	EXP 	Device response: <KeyPress from None: t=122.20330680068582, value=up, duration=None>
+122.2122 	EXP 	New trial (rep=87, index=0): <Trial 87 (0 in rep 87) data={'thisN': 87, 'thisTrialN': 0, 'thisRepN': 87}>
+122.2132 	DATA 	Keypress: up
+122.2283 	EXP 	fixation: autoDraw = False
+122.2283 	EXP 	grating: autoDraw = False
+122.2283 	EXP 	grating: ori = np.float64(0.0)
+122.2283 	EXP 	fixation: autoDraw = True
+122.4287 	EXP 	Device response: <KeyPress from None: t=121.9238256001845, value=up, duration=0.4992386996746063>
+122.6296 	EXP 	Device response: <KeyPress from None: t=122.61984980013222, value=up, duration=None>
+122.6312 	DATA 	Keypress: up
+122.8284 	EXP 	Device response: <KeyPress from None: t=122.20330680068582, value=up, duration=0.6128103993833065>
+123.0288 	EXP 	Device response: <KeyPress from None: t=123.01415780000389, value=up, duration=None>
+123.0303 	DATA 	Keypress: up
+123.2280 	INFO 	Keyboard events cleared
+123.2279 	EXP 	fixation: autoDraw = False
+123.2279 	EXP 	grating: autoDraw = True
+123.4119 	EXP 	Device response: <KeyPress from None: t=123.40023609995842, value=up, duration=None>
+123.4126 	EXP 	New trial (rep=88, index=0): <Trial 88 (0 in rep 88) data={'thisN': 88, 'thisTrialN': 0, 'thisRepN': 88}>
+123.4144 	DATA 	Keypress: up
+123.4281 	EXP 	fixation: autoDraw = False
+123.4281 	EXP 	grating: autoDraw = False
+123.4281 	EXP 	grating: ori = np.float64(0.0)
+123.4281 	EXP 	fixation: autoDraw = True
+123.5782 	EXP 	Device response: <KeyPress from None: t=122.61984980013222, value=up, duration=0.9529119003564119>
+123.8444 	EXP 	Device response: <KeyPress from None: t=123.84106149990112, value=up, duration=None>
+123.8451 	DATA 	Keypress: up
+124.0277 	EXP 	Device response: <KeyPress from None: t=123.01415780000389, value=up, duration=1.0005966005846858>
+124.1941 	EXP 	Device response: <KeyPress from None: t=124.1919456999749, value=up, duration=None>
+124.1953 	DATA 	Keypress: up
+124.4099 	EXP 	Device response: <KeyPress from None: t=123.40023609995842, value=up, duration=0.9934804001823068>
+124.4263 	INFO 	Keyboard events cleared
+124.4263 	EXP 	grating: autoDraw = True
+124.4434 	EXP 	fixation: autoDraw = False
+124.5792 	EXP 	Device response: <KeyPress from None: t=124.5787104004994, value=down, duration=None>
+124.5798 	EXP 	New trial (rep=89, index=0): <Trial 89 (0 in rep 89) data={'thisN': 89, 'thisTrialN': 0, 'thisRepN': 89}>
+124.5817 	DATA 	Keypress: down
+124.5935 	EXP 	fixation: autoDraw = False
+124.5935 	EXP 	grating: autoDraw = False
+124.5935 	EXP 	grating: ori = np.float64(0.0)
+124.5935 	EXP 	fixation: autoDraw = True
+124.7766 	EXP 	Device response: <KeyPress from None: t=124.5787104004994, value=down, duration=0.1943375002592802>
+124.9769 	EXP 	Device response: <KeyPress from None: t=124.9658194007352, value=down, duration=None>
+124.9780 	DATA 	Keypress: down
+125.0930 	EXP 	Device response: <KeyPress from None: t=124.9658194007352, value=down, duration=0.12560269981622696>
+125.3259 	EXP 	Device response: <KeyPress from None: t=125.32293350063264, value=down, duration=None>
+125.3268 	DATA 	Keypress: down
+125.5425 	EXP 	Device response: <KeyPress from None: t=125.32293350063264, value=down, duration=0.21126249991357327>
+125.5926 	INFO 	Keyboard events cleared
+125.5924 	EXP 	grating: autoDraw = True
+125.6090 	EXP 	fixation: autoDraw = False
+125.8259 	EXP 	Device response: <KeyPress from None: t=125.8183765001595, value=down, duration=None>
+125.8262 	EXP 	New trial (rep=90, index=0): <Trial 90 (0 in rep 90) data={'thisN': 90, 'thisTrialN': 0, 'thisRepN': 90}>
+125.8277 	DATA 	Keypress: down
+125.8421 	EXP 	fixation: autoDraw = False
+125.8421 	EXP 	grating: autoDraw = False
+125.8421 	EXP 	grating: ori = np.float64(0.0)
+125.8421 	EXP 	fixation: autoDraw = True
+125.9750 	EXP 	Device response: <KeyPress from None: t=125.8183765001595, value=down, duration=0.1451332001015544>
+126.1439 	DATA 	Keypress: down
+126.1587 	EXP 	Device response: <KeyPress from None: t=126.14297390077263, value=down, duration=None>
+126.3084 	EXP 	Device response: <KeyPress from None: t=126.14297390077263, value=down, duration=0.15827189944684505>
+126.5911 	EXP 	Device response: <KeyPress from None: t=126.58482730016112, value=down, duration=None>
+126.5918 	DATA 	Keypress: down
+126.7755 	EXP 	Device response: <KeyPress from None: t=126.58482730016112, value=down, duration=0.1856928002089262>
+126.8415 	INFO 	Keyboard events cleared
+126.8413 	EXP 	fixation: autoDraw = False
+126.8413 	EXP 	grating: autoDraw = True
+127.0415 	EXP 	Device response: <KeyPress from None: t=127.02788600046188, value=down, duration=None>
+127.0419 	EXP 	New trial (rep=91, index=0): <Trial 91 (0 in rep 91) data={'thisN': 91, 'thisTrialN': 0, 'thisRepN': 91}>
+127.0433 	DATA 	Keypress: down
+127.0576 	EXP 	fixation: autoDraw = False
+127.0576 	EXP 	grating: autoDraw = False
+127.0576 	EXP 	grating: ori = np.float64(1.0)
+127.0576 	EXP 	fixation: autoDraw = True
+127.2916 	EXP 	Device response: <KeyPress from None: t=127.02788600046188, value=down, duration=0.25859159976243973>
+127.5404 	EXP 	Device response: <KeyPress from None: t=127.53254730068147, value=down, duration=None>
+127.5409 	DATA 	Keypress: down
+127.7235 	EXP 	Device response: <KeyPress from None: t=127.53254730068147, value=down, duration=0.1871237000450492>
+128.0568 	INFO 	Keyboard events cleared
+128.0566 	EXP 	grating: autoDraw = True
+128.0732 	EXP 	fixation: autoDraw = False
+128.2241 	EXP 	Device response: <KeyPress from None: t=128.22291090060025, value=down, duration=None>
+128.2247 	EXP 	New trial (rep=92, index=0): <Trial 92 (0 in rep 92) data={'thisN': 92, 'thisTrialN': 0, 'thisRepN': 92}>
+128.2268 	DATA 	Keypress: down
+128.2397 	EXP 	fixation: autoDraw = False
+128.2397 	EXP 	grating: autoDraw = False
+128.2397 	EXP 	grating: ori = np.float64(0.0)
+128.2397 	EXP 	fixation: autoDraw = True
+128.3411 	EXP 	Device response: <KeyPress from None: t=128.22291090060025, value=down, duration=0.11785919964313507>
+128.4728 	EXP 	Device response: <KeyPress from None: t=128.46424099989235, value=down, duration=None>
+128.4732 	DATA 	Keypress: down
+128.5898 	EXP 	Device response: <KeyPress from None: t=128.46424099989235, value=down, duration=0.10965400002896786>
+128.6731 	EXP 	Device response: <KeyPress from None: t=128.66305530071259, value=down, duration=None>
+128.6737 	DATA 	Keypress: down
+128.7725 	EXP 	Device response: <KeyPress from None: t=128.66305530071259, value=down, duration=0.10548759996891022>
+128.8571 	EXP 	Device response: <KeyPress from None: t=128.85662310011685, value=down, duration=None>
+128.8585 	DATA 	Keypress: down
+128.9734 	EXP 	Device response: <KeyPress from None: t=128.85662310011685, value=down, duration=0.10052239987999201>
+129.0553 	EXP 	Device response: <KeyPress from None: t=129.05136360041797, value=down, duration=None>
+129.0559 	DATA 	Keypress: down
+129.1726 	EXP 	Device response: <KeyPress from None: t=129.05136360041797, value=down, duration=0.11181609984487295>
+129.2386 	INFO 	Keyboard events cleared
+129.2385 	EXP 	grating: autoDraw = True
+129.2555 	EXP 	fixation: autoDraw = False
+129.4388 	EXP 	Device response: <KeyPress from None: t=129.4343751007691, value=down, duration=None>
+129.4391 	EXP 	New trial (rep=93, index=0): <Trial 93 (0 in rep 93) data={'thisN': 93, 'thisTrialN': 0, 'thisRepN': 93}>
+129.4402 	DATA 	Keypress: down
+129.4554 	EXP 	fixation: autoDraw = False
+129.4554 	EXP 	grating: autoDraw = False
+129.4554 	EXP 	grating: ori = np.float64(-4.0)
+129.4554 	EXP 	fixation: autoDraw = True
+129.6049 	EXP 	Device response: <KeyPress from None: t=129.4343751007691, value=down, duration=0.16655239928513765>
+130.1046 	EXP 	Device response: <KeyPress from None: t=130.09741440042853, value=down, duration=None>
+130.1051 	DATA 	Keypress: down
+130.2384 	EXP 	Device response: <KeyPress from None: t=130.09741440042853, value=down, duration=0.13268399983644485>
+130.4542 	INFO 	Keyboard events cleared
+130.4540 	EXP 	grating: autoDraw = True
+130.4707 	EXP 	fixation: autoDraw = False
+130.4878 	EXP 	Device response: <KeyPress from None: t=130.4840139001608, value=down, duration=None>
+130.4881 	EXP 	New trial (rep=94, index=0): <Trial 94 (0 in rep 94) data={'thisN': 94, 'thisTrialN': 0, 'thisRepN': 94}>
+130.4896 	DATA 	Keypress: down
+130.5039 	EXP 	fixation: autoDraw = False
+130.5039 	EXP 	grating: autoDraw = False
+130.5039 	EXP 	grating: ori = np.float64(0.0)
+130.5039 	EXP 	fixation: autoDraw = True
+130.6871 	EXP 	Device response: <KeyPress from None: t=130.4840139001608, value=down, duration=0.18673310056328773>
+130.9203 	EXP 	Device response: <KeyPress from None: t=130.91118590068072, value=down, duration=None>
+130.9207 	DATA 	Keypress: down
+131.1051 	EXP 	Device response: <KeyPress from None: t=130.91118590068072, value=down, duration=0.17769599985331297>
+131.3042 	EXP 	Device response: <KeyPress from None: t=131.28990910016, value=down, duration=None>
+131.3055 	DATA 	Keypress: down
+131.4868 	EXP 	Device response: <KeyPress from None: t=131.28990910016, value=down, duration=0.1906401002779603>
+131.5027 	INFO 	Keyboard events cleared
+131.5026 	EXP 	grating: autoDraw = True
+131.5193 	EXP 	fixation: autoDraw = False
+131.6699 	EXP 	Device response: <KeyPress from None: t=131.65911790076643, value=down, duration=None>
+131.6702 	EXP 	New trial (rep=95, index=0): <Trial 95 (0 in rep 95) data={'thisN': 95, 'thisTrialN': 0, 'thisRepN': 95}>
+131.6713 	DATA 	Keypress: down
+131.6864 	EXP 	fixation: autoDraw = False
+131.6864 	EXP 	grating: autoDraw = False
+131.6864 	EXP 	grating: ori = np.float64(0.0)
+131.6864 	EXP 	fixation: autoDraw = True
+131.8695 	EXP 	Device response: <KeyPress from None: t=131.65911790076643, value=down, duration=0.20531619992107153>
+132.0364 	EXP 	Device response: <KeyPress from None: t=132.0255899000913, value=down, duration=None>
+132.0372 	DATA 	Keypress: down
+132.2195 	EXP 	Device response: <KeyPress from None: t=132.0255899000913, value=down, duration=0.1823912998661399>
+132.3525 	EXP 	Device response: <KeyPress from None: t=132.3460972001776, value=down, duration=None>
+132.3534 	DATA 	Keypress: down
+132.5524 	EXP 	Device response: <KeyPress from None: t=132.3460972001776, value=down, duration=0.19720069970935583>
+132.6854 	INFO 	Keyboard events cleared
+132.6853 	EXP 	grating: autoDraw = True
+132.7021 	EXP 	fixation: autoDraw = False
+132.8022 	EXP 	Device response: <KeyPress from None: t=132.78868160024285, value=up, duration=None>
+132.8024 	EXP 	New trial (rep=96, index=0): <Trial 96 (0 in rep 96) data={'thisN': 96, 'thisTrialN': 0, 'thisRepN': 96}>
+132.8028 	DATA 	Keypress: up
+132.8184 	EXP 	fixation: autoDraw = False
+132.8184 	EXP 	grating: autoDraw = False
+132.8184 	EXP 	grating: ori = np.float64(-4.0)
+132.8184 	EXP 	fixation: autoDraw = True
+132.9686 	EXP 	Device response: <KeyPress from None: t=123.84106149990112, value=up, duration=9.123658900149167>
+133.2359 	EXP 	Device response: <KeyPress from None: t=133.23492750059813, value=up, duration=None>
+133.2373 	DATA 	Keypress: up
+133.3353 	EXP 	Device response: <KeyPress from None: t=124.1919456999749, value=up, duration=9.135714800097048>
+133.5853 	EXP 	Device response: <KeyPress from None: t=133.57231270056218, value=up, duration=None>
+133.5871 	DATA 	Keypress: up
+133.7511 	EXP 	Device response: <KeyPress from None: t=132.78868160024285, value=up, duration=0.961595700122416>
+133.8178 	INFO 	Keyboard events cleared
+133.8175 	EXP 	fixation: autoDraw = False
+133.8175 	EXP 	grating: autoDraw = True
+134.0506 	EXP 	Device response: <KeyPress from None: t=134.0392316998914, value=up, duration=None>
+134.0508 	EXP 	New trial (rep=97, index=0): <Trial 97 (0 in rep 97) data={'thisN': 97, 'thisTrialN': 0, 'thisRepN': 97}>
+134.0514 	DATA 	Keypress: up
+134.0674 	EXP 	fixation: autoDraw = False
+134.0674 	EXP 	grating: autoDraw = False
+134.0674 	EXP 	grating: ori = np.float64(0.0)
+134.0674 	EXP 	fixation: autoDraw = True
+134.1341 	EXP 	Device response: <KeyPress from None: t=133.23492750059813, value=up, duration=0.8971655992791057>
+134.3505 	EXP 	Device response: <KeyPress from None: t=134.34604000020772, value=up, duration=None>
+134.3515 	DATA 	Keypress: up
+134.5505 	EXP 	Device response: <KeyPress from None: t=133.57231270056218, value=up, duration=0.9710789993405342>
+134.8675 	EXP 	Device response: <KeyPress from None: t=134.856380100362, value=up, duration=None>
+134.8684 	DATA 	Keypress: up
+135.0496 	INFO 	Keyboard events cleared
+135.0495 	EXP 	grating: autoDraw = True
+135.0828 	EXP 	fixation: autoDraw = False
+135.3491 	EXP 	grating: autoDraw = False
+135.3665 	EXP 	Device response: <KeyPress from None: t=135.35941070038825, value=up, duration=None>
+135.3668 	EXP 	New trial (rep=98, index=0): <Trial 98 (0 in rep 98) data={'thisN': 98, 'thisTrialN': 0, 'thisRepN': 98}>
+135.3683 	DATA 	Keypress: up
+135.3827 	EXP 	fixation: autoDraw = False
+135.3827 	EXP 	grating: autoDraw = False
+135.3827 	EXP 	grating: ori = np.float64(0.0)
+135.3827 	EXP 	fixation: autoDraw = True
+135.5330 	EXP 	Device response: <KeyPress from None: t=134.0392316998914, value=up, duration=1.492178000509739>
+135.8652 	EXP 	Device response: <KeyPress from None: t=135.85998360067606, value=up, duration=None>
+135.8657 	DATA 	Keypress: up
+136.0328 	EXP 	Device response: <KeyPress from None: t=134.34604000020772, value=up, duration=1.6751113003119826>
+136.3817 	INFO 	Keyboard events cleared
+136.3816 	EXP 	grating: autoDraw = True
+136.3982 	EXP 	fixation: autoDraw = False
+136.4815 	EXP 	Device response: <KeyPress from None: t=136.4677571998909, value=up, duration=None>
+136.4817 	EXP 	New trial (rep=99, index=0): <Trial 99 (0 in rep 99) data={'thisN': 99, 'thisTrialN': 0, 'thisRepN': 99}>
+136.4824 	DATA 	Keypress: up
+136.4977 	EXP 	fixation: autoDraw = False
+136.4977 	EXP 	grating: autoDraw = False
+136.4977 	EXP 	grating: ori = np.float64(-3.0)
+136.4977 	EXP 	fixation: autoDraw = True
+136.6817 	EXP 	Device response: <KeyPress from None: t=134.856380100362, value=up, duration=1.809544499963522>
+137.0484 	EXP 	Device response: <KeyPress from None: t=137.0420148000121, value=up, duration=None>
+137.0494 	DATA 	Keypress: up
+137.1980 	EXP 	Device response: <KeyPress from None: t=135.35941070038825, value=up, duration=1.8282580003142357>
+137.4974 	INFO 	Keyboard events cleared
+137.4972 	EXP 	fixation: autoDraw = False
+137.4972 	EXP 	grating: autoDraw = True
+137.6645 	EXP 	Device response: <KeyPress from None: t=137.652786700055, value=up, duration=None>
+137.7509 	INFO 	saved data to C:\Users\fazil\data\p-3_Selective Orientation_2025-09-09_09h21.53.231_trials.csv
+137.7514 	DATA 	Keypress: up
+137.7527 	EXP 	fixation: autoDraw = False
+137.7527 	EXP 	grating: autoDraw = False
+137.7528 	EXP 	Selective Orientation: status = STOPPED
+137.7725 	INFO 	saved data to 'C:\\Users\\fazil\\data\\p-3_Selective Orientation_2025-09-09_09h21.53.231.csv'
+137.7743 	INFO 	saved data to C:\Users\fazil\data\p-3_Selective Orientation_2025-09-09_09h21.53.231.psydat
+138.0940 	WARNING 	Stopping key buffers but this could be dangerous ifother keyboards rely on the same.
+138.1683 	WARNING 	Stopping key buffers but this could be dangerous ifother keyboards rely on the same.
